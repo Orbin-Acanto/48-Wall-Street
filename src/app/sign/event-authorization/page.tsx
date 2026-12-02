@@ -27,7 +27,7 @@ import SignaturePad from '@/components/SignaturePad';
 const COMPANY = {
   name: '48 Wall Street Events',
   legal: '48 Wall Street Events Inc.',
-  address: '140 Florida St, Farmingdale, NY 11735',
+  address: '48 Wall Street, New York, NY 10005',
   phone: '212.971.5353',
   phoneHref: '+12129715353',
   email: 'info@48wallnyc.com',

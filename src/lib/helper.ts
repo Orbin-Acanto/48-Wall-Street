@@ -1175,7 +1175,7 @@ export async function generateCreditCardAuthPDF(
     doc.setFont('helvetica', 'normal');
     doc.setTextColor(60, 60, 60);
     doc.text(
-      '48 Wall St • New York, NY 10005 • Toll Free: 877.885.0705 • NYC: 212.971.5353 • Fax: 631.980.0271',
+      '48 Wall St • New York, NY 10005 • Toll Free: 877.885.0705 • NYC: 212.971.5353',
       pageWidth / 2,
       32,
       { align: 'center' }
@@ -1234,7 +1234,6 @@ export async function generateCreditCardAuthPDF(
   doc.setFont('helvetica', 'normal');
   doc.text('Toll Free: 877.885.0705', margin + 8, formInfoY + 22);
   doc.text('NYC: 212.971.5353', margin + 8, formInfoY + 26);
-  doc.text('FAX:  631.980.0271', margin + 8, formInfoY + 30);
 
   yPos += 50;
 
@@ -1552,7 +1551,7 @@ export async function generateCreditCardAuthPDF(
   doc.text(data.ipAddress, margin + 22, yPos);
 
   const cardFooter =
-    '48 Wall Street Events Inc. • 140 Florida St, Farmingdale, NY 11735 • 877.885.0705';
+    '48 Wall Street Events Inc. • 48 Wall Street, New York, NY 10005 • 877.885.0705';
   addFooter(cardFooter);
   addCertificatePage(cardFooter);
 
