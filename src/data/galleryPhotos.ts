@@ -436,46 +436,10 @@ export const galleryPhotos: GPhoto[] = [
     aspect: 1.7775,
   },
   {
-    src: '/gallery/fashion/fashion-10.jpg',
-    alt: 'Brand fashion launch event at 48 Wall Street, historic Wall Street venue',
-    category: 'fashion',
-    aspect: 1.4983,
-  },
-  {
-    src: '/gallery/fashion/fashion-11.jpg',
-    alt: 'Backstage to runway fashion production at 48 Wall Street, NYC',
-    category: 'fashion',
-    aspect: 1.3333,
-  },
-  {
     src: '/gallery/fashion/fashion-12.jpg',
     alt: 'Fashion show runway on the grand marble staircase at 48 Wall Street, NYC',
     category: 'fashion',
     aspect: 1.0,
-  },
-  {
-    src: '/gallery/fashion/fashion-13.jpg',
-    alt: 'New York Fashion Week presentation at 48 Wall Street, Financial District venue',
-    category: 'fashion',
-    aspect: 1.3328,
-  },
-  {
-    src: '/gallery/fashion/fashion-14.jpg',
-    alt: 'Runway lighting design in the Banking Hall at 48 Wall Street, Lower Manhattan',
-    category: 'fashion',
-    aspect: 1.4983,
-  },
-  {
-    src: '/gallery/fashion/fashion-15.jpg',
-    alt: 'Fashion show guest seating along the runway at 48 Wall Street, NYC',
-    category: 'fashion',
-    aspect: 1.3333,
-  },
-  {
-    src: '/gallery/fashion/fashion-16.jpg',
-    alt: 'Designer showcase in the historic Grand Mezzanine at 48 Wall Street',
-    category: 'fashion',
-    aspect: 1.3333,
   },
   {
     src: '/gallery/fashion/fashion-17.jpg',
@@ -484,34 +448,10 @@ export const galleryPhotos: GPhoto[] = [
     aspect: 1.4992,
   },
   {
-    src: '/gallery/fashion/fashion-18.jpg',
-    alt: 'Fashion presentation staging at 48 Wall Street, 1927 landmark venue Manhattan',
-    category: 'fashion',
-    aspect: 1.3333,
-  },
-  {
-    src: '/gallery/fashion/fashion-19.jpg',
-    alt: 'Front row fashion show seating at 48 Wall Street, Financial District NYC',
-    category: 'fashion',
-    aspect: 1.4985,
-  },
-  {
     src: '/gallery/fashion/fashion-20.jpg',
     alt: 'Brand fashion launch event at 48 Wall Street, historic Wall Street venue',
     category: 'fashion',
     aspect: 1.4978,
-  },
-  {
-    src: '/gallery/fashion/fashion-21.jpg',
-    alt: 'Backstage to runway fashion production at 48 Wall Street, NYC',
-    category: 'fashion',
-    aspect: 1.328,
-  },
-  {
-    src: '/gallery/fashion/fashion-22.jpg',
-    alt: 'Fashion show runway on the grand marble staircase at 48 Wall Street, NYC',
-    category: 'fashion',
-    aspect: 1.328,
   },
   {
     src: '/gallery/bar/bar-02.jpg',

@@ -1,6 +1,6 @@
 import React from 'react';
 import EventDetails from '@/components/EventDetails';
-import SantaSection from '@/components/SantaSection';
+import PrivateDinnerBanner from '@/components/PrivateDinnerBanner';
 import HolidayThemes from '@/components/HolidayThemes';
 import { holidayData } from '@/data';
 
@@ -13,7 +13,7 @@ export default function HolidayPage() {
       afterBrochure={
         <>
           <HolidayThemes background="whitesmoke" />
-          <SantaSection background="white" />
+          <PrivateDinnerBanner background="white" />
         </>
       }
     />

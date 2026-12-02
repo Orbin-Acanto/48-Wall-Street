@@ -356,13 +356,6 @@
     "finalBytes": 446403,
     "resized": false
   },
-  "public/event/Alice_Oliva/3.jpg": {
-    "hash": "0cdd1a196994a28774422ced3bd4b7f1bea6f18f",
-    "optimizedAt": "2026-06-28T04:06:41.403Z",
-    "originalBytes": 852233,
-    "finalBytes": 386607,
-    "resized": false
-  },
   "public/event/Cornell/1.jpg": {
     "hash": "a123a5767a9cae3f0a0af20b76eb9feaac8018a0",
     "optimizedAt": "2026-06-28T04:06:41.609Z",
@@ -2491,32 +2484,11 @@
     "finalBytes": 435439,
     "resized": false
   },
-  "public/events/fashion/gallery-01.jpg": {
-    "hash": "d8918c67f80ad2341e81dedef5a7d734667601c9",
-    "optimizedAt": "2026-07-21T22:00:24.009Z",
-    "originalBytes": 1082145,
-    "finalBytes": 809552,
-    "resized": true
-  },
-  "public/events/fashion/gallery-02.jpg": {
-    "hash": "8664cd9821eb486ae25f557cd1b8e6288daae356",
-    "optimizedAt": "2026-07-21T22:00:24.522Z",
-    "originalBytes": 1465721,
-    "finalBytes": 1086402,
-    "resized": true
-  },
   "public/events/fashion/gallery-03.jpg": {
     "hash": "6355c127cc95c14a11a3ba793f75df32e314d029",
     "optimizedAt": "2026-07-21T22:00:25.063Z",
     "originalBytes": 1526186,
     "finalBytes": 1134151,
-    "resized": true
-  },
-  "public/events/fashion/gallery-04.jpg": {
-    "hash": "7f4268070f811fc9e1899c147f701bdf5b3219ac",
-    "optimizedAt": "2026-07-21T22:00:25.481Z",
-    "originalBytes": 1058002,
-    "finalBytes": 830157,
     "resized": true
   },
   "public/events/fashion/gallery-05.jpg": {
@@ -2525,27 +2497,6 @@
     "originalBytes": 2444012,
     "finalBytes": 1175635,
     "resized": true
-  },
-  "public/events/fashion/gallery-06.jpg": {
-    "hash": "64c063bc8c3a42f88931e13582ed05d4b9244024",
-    "optimizedAt": "2026-07-21T22:00:26.589Z",
-    "originalBytes": 1346637,
-    "finalBytes": 1020612,
-    "resized": true
-  },
-  "public/events/featured/alice-oliva/gallery-01.jpg": {
-    "hash": "b42c86108dcc3e9af5d43498bc15533182f581a3",
-    "optimizedAt": "2026-07-21T22:00:26.704Z",
-    "originalBytes": 505171,
-    "finalBytes": 259787,
-    "resized": false
-  },
-  "public/events/featured/alice-oliva/gallery-03.jpg": {
-    "hash": "0cdd1a196994a28774422ced3bd4b7f1bea6f18f",
-    "optimizedAt": "2026-07-21T22:00:26.865Z",
-    "originalBytes": 386607,
-    "finalBytes": 386607,
-    "resized": false
   },
   "public/events/featured/cornell/gallery-01.jpg": {
     "hash": "a123a5767a9cae3f0a0af20b76eb9feaac8018a0",
@@ -5459,25 +5410,11 @@
     "finalBytes": 881071,
     "resized": true
   },
-  "public/gallery/fashion/fashion-11.jpg": {
-    "hash": "bf4056021ae715317261614d70c0c72ebe1c3e2f",
-    "optimizedAt": "2026-07-24T21:07:57.755Z",
-    "originalBytes": 2285572,
-    "finalBytes": 782738,
-    "resized": true
-  },
   "public/gallery/fashion/fashion-12.jpg": {
     "hash": "ec186ff70b8169bca93e27cc59b7cb04c0a14090",
     "optimizedAt": "2026-07-23T05:23:35.441Z",
     "originalBytes": 2010264,
     "finalBytes": 1354097,
-    "resized": true
-  },
-  "public/gallery/fashion/fashion-16.jpg": {
-    "hash": "45efc97dd3e77c078ba50259c8f24f58b0575dbd",
-    "optimizedAt": "2026-07-24T21:07:58.579Z",
-    "originalBytes": 2156845,
-    "finalBytes": 878142,
     "resized": true
   },
   "public/gallery/fashion/fashion-17.jpg": {
@@ -5487,32 +5424,11 @@
     "finalBytes": 1086402,
     "resized": true
   },
-  "public/gallery/fashion/fashion-18.jpg": {
-    "hash": "4c3822ea3d375aaabae069ff4f4661cbfb5d684e",
-    "optimizedAt": "2026-07-24T21:07:59.031Z",
-    "originalBytes": 2064364,
-    "finalBytes": 1064177,
-    "resized": true
-  },
-  "public/gallery/fashion/fashion-19.jpg": {
-    "hash": "1017a1f0fab43739a312dbeb6881d647fad64f0f",
-    "optimizedAt": "2026-07-24T21:07:59.445Z",
-    "originalBytes": 1854598,
-    "finalBytes": 892981,
-    "resized": true
-  },
   "public/gallery/fashion/fashion-20.jpg": {
     "hash": "32e98dd9c652ebbc659955a72a24127dc0f060d3",
     "optimizedAt": "2026-07-24T21:07:59.932Z",
     "originalBytes": 1940570,
     "finalBytes": 1081634,
-    "resized": true
-  },
-  "public/gallery/fashion/fashion-21.jpg": {
-    "hash": "7c441c41df1072df380a5772f5fad5c83180144e",
-    "optimizedAt": "2026-07-24T21:08:00.314Z",
-    "originalBytes": 1360754,
-    "finalBytes": 817562,
     "resized": true
   },
   "public/gallery/non/nonprofit-04.jpg": {
@@ -5849,20 +5765,6 @@
     "optimizedAt": "2026-07-24T21:07:56.832Z",
     "originalBytes": 3470912,
     "finalBytes": 1332059,
-    "resized": true
-  },
-  "public/gallery/fashion/fashion-15.jpg": {
-    "hash": "0878812c34676ee27c8b86df5df64990464e9a4b",
-    "optimizedAt": "2026-07-24T21:07:58.163Z",
-    "originalBytes": 2147814,
-    "finalBytes": 803505,
-    "resized": true
-  },
-  "public/gallery/fashion/fashion-22.jpg": {
-    "hash": "e411342df47f4a42475d14f2aae31e52ea366f18",
-    "optimizedAt": "2026-07-24T21:08:00.762Z",
-    "originalBytes": 1847432,
-    "finalBytes": 1005203,
     "resized": true
   },
   "public/gallery/holiday/holiday-04.jpg": {

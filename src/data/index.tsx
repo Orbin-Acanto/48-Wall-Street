@@ -2142,28 +2142,28 @@ export const fashionData: EventShowcaseProps = {
     "Fashion is more than what appears on the runway, it is the atmosphere, architecture, lighting, energy, and story surrounding every look. At 48 Wall Street, designers and brands are welcomed into one of New York City's most visually powerful event spaces, where historic grandeur creates a dramatic stage for unforgettable fashion moments.\n\nSet within a landmark 1920s banking hall in the heart of the Financial District, 48 Wall Street offers a cinematic runway environment defined by soaring 30-foot ceilings, a grand marble staircase, Palladian windows, original crystal chandeliers, and timeless architectural detail. Every entrance, runway walk, and collection reveal is elevated by a setting that feels both iconic and distinctly New York.\n\nWhether producing a full New York Fashion Week runway show, an intimate designer presentation, a luxury showroom experience, a press preview, or a high-profile brand activation, our in-house event and production teams manage every element with precision. From custom staging and runway builds to lighting design, audiovisual production, backstage support, hospitality, catering, and guest flow, every detail is expertly coordinated so your creative team can remain focused on the collection.\n\nAt 48 Wall Street, fashion is presented with scale, sophistication, and impact, making it one of the most distinctive runway and presentation venues in Lower Manhattan.",
   images: [
     {
-      src: '/events/fashion/gallery-01.jpg',
-      alt: 'Runway show at 48 Wall Street',
-    },
-    {
-      src: '/events/fashion/gallery-02.jpg',
+      src: '/events/fashion/gallery-03.jpg',
       alt: 'Fashion presentation in the historic banking hall',
     },
     {
-      src: '/events/fashion/gallery-03.jpg',
-      alt: 'Runway production under crystal chandeliers',
+      src: '/gallery/fashion/fashion-02.jpg',
+      alt: 'Runway show at 48 Wall Street',
     },
     {
-      src: '/events/fashion/gallery-04.jpg',
+      src: '/gallery/fashion/fashion-04.jpg',
       alt: 'Designer showcase at 48 Wall Street',
     },
     {
       src: '/events/fashion/gallery-05.jpg',
+      alt: 'Runway production under crystal chandeliers',
+    },
+    {
+      src: '/gallery/fashion/fashion-12.jpg',
       alt: 'Fashion event on the runway',
     },
     {
-      src: '/events/fashion/gallery-06.jpg',
-      alt: 'Luxury brand activation at 48 Wall Street',
+      src: '/gallery/fashion/fashion-08.jpg',
+      alt: 'Live performance at a fashion event at 48 Wall Street',
     },
   ],
   tags: [
@@ -2668,13 +2668,13 @@ export const items = [
   },
   {
     images: [
-      '/events/featured/alice-oliva/gallery-01.jpg',
-      '/events/featured/alice-oliva/gallery-02.jpg',
-      '/events/featured/alice-oliva/gallery-03.jpg',
+      '/gallery/fashion/fashion-03.jpg',
+      '/gallery/fashion/fashion-20.jpg',
+      '/gallery/fashion/fashion-08.jpg',
     ],
-    title: 'Immersive Fashion Show',
+    title: 'Runway Fashion Show',
     category: 'Fashion Shows',
-    location: 'Alice + Oliva',
+    location: 'New York Fashion Week',
     tagline: 'Where Bold Vision Meets an Iconic Runway',
   },
 
@@ -3211,16 +3211,6 @@ export const videoGallery = [
   {
     src: 'https://vimeo.com/839172315/d7befe76de',
     alt: 'SANYFW at 48 Wall Street',
-    categories: 'special',
-  },
-  {
-    src: 'https://vimeo.com/864819311/0ec3092440',
-    alt: 'Alice + Olivia and SANYFW at 48 Wall Street',
-    categories: 'special',
-  },
-  {
-    src: 'https://vimeo.com/864132997/9fba97afac',
-    alt: 'Alice + Olivia - NYFW',
     categories: 'special',
   },
   {

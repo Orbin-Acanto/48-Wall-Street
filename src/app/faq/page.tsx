@@ -170,7 +170,7 @@ const groups: { title: string; faqs: Faq[] }[] = [
       },
       {
         q: 'What happens at 48 Wall Street during the holiday season?',
-        a: 'Besides private holiday parties, the venue offers seasonal experiences you can book online, including Sit Down With Santa visits on weekends and private dinners in The Alexander Hamilton Office. The Vault also hosts a Prohibition inspired holiday speakeasy for private events.',
+        a: 'Besides private holiday parties, the venue offers private dinners in The Alexander Hamilton Office that you can book online. The Vault also hosts a Prohibition inspired holiday speakeasy for private events.',
         link: { href: '/events/holiday-events', label: 'Holiday events' },
       },
     ],

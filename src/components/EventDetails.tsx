@@ -52,8 +52,7 @@ export interface EventShowcaseProps {
   brochure?: BrochureConfig;
   /**
    * Optional full-width content rendered immediately after the brochure
-   * section. Used for page-specific features such as the holiday Santa
-   * experience.
+   * section. Used for page-specific features such as the holiday themes.
    */
   afterBrochure?: React.ReactNode;
 }
