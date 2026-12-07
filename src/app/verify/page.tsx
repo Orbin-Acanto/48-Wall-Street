@@ -148,7 +148,7 @@ export default function VerifyDocumentPage() {
               </p>
               This file is not an executed document issued by 48 Wall Street, or
               it has been changed since it was signed. Please contact our Event
-              Services team at 212.971.5353.
+              Services team at 877.885.0705.
             </div>
           )}
 

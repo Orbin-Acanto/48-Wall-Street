@@ -550,7 +550,7 @@ export default function BookingModal({
                       <div className="border-primary/30 bg-primary/5 border p-6">
                         <p className="font-secondary text-[13.5px] leading-relaxed text-gray-300">
                           Online booking is not connected yet. Please call us on
-                          212.971.5353 or email info@48WallNYC.com and our team
+                          877.885.0705 or email info@48WallNYC.com and our team
                           will arrange your {theme.slotNoun}.
                         </p>
                       </div>

@@ -82,10 +82,10 @@ const RulesRegulations = () => {
             <p className="font-secondary mt-2 text-gray-600">
               Phone:{' '}
               <a
-                href="tel:+12129715353"
+                href="tel:+18778850705"
                 className="text-primary hover:underline"
               >
-                (212) 971-5353
+                (877) 885-0705
               </a>
             </p>
             <p className="font-secondary text-gray-600">
@@ -693,7 +693,7 @@ const RulesRegulations = () => {
           </div>
           <div className="flex items-center gap-2">
             <Phone className="text-primary h-5 w-5" />
-            <span className="font-secondary text-sm">212.971.5353</span>
+            <span className="font-secondary text-sm">877.885.0705</span>
           </div>
           <div className="flex items-center gap-2">
             <Mail className="text-primary h-5 w-5" />
@@ -842,11 +842,11 @@ const RulesRegulations = () => {
 
           <div className="text-whitesmoke mb-10 flex flex-wrap items-center justify-center gap-6">
             <a
-              href="tel:+12129715353"
+              href="tel:+18778850705"
               className="font-secondary hover:text-primary flex items-center gap-2 transition-colors"
             >
               <Phone className="h-5 w-5" />
-              <span>212.971.5353</span>
+              <span>877.885.0705</span>
             </a>
             <a
               href="mailto:info@48WallNYC.com"

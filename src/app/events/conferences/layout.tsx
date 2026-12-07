@@ -70,7 +70,7 @@ export default function ConferencesLayout({
                 postalCode: '10005',
                 addressCountry: 'US',
               },
-              telephone: '212.971.5353',
+              telephone: '877.885.0705',
               email: 'info@48WallNYC.com',
               url: 'https://www.48wallnyc.com',
             },
@@ -286,7 +286,7 @@ export default function ConferencesLayout({
                 name: 'How do I get pricing for a conference at 48 Wall Street?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'Contact our events team at info@48WallNYC.com or call 212.971.5353 with your event date, expected attendance, and program details. We will put together a proposal tailored to your specific conference needs.',
+                  text: 'Contact our events team at info@48WallNYC.com or call 877.885.0705 with your event date, expected attendance, and program details. We will put together a proposal tailored to your specific conference needs.',
                 },
               },
             ],

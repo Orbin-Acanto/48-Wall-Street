@@ -74,7 +74,7 @@ export default function AboutLayout({
                 latitude: 40.707421,
                 longitude: -74.009224,
               },
-              telephone: '212.971.5353',
+              telephone: '877.885.0705',
               email: 'info@48WallNYC.com',
               url: 'https://www.48wallnyc.com',
               maximumAttendeeCapacity: 500,

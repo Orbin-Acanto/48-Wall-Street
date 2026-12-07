@@ -106,7 +106,7 @@ export const metadata: Metadata = {
     'business:contact_data:postal_code': '10005',
     'business:contact_data:country_name': 'United States',
     'business:contact_data:email': 'info@48WallNYC.com',
-    'business:contact_data:phone_number': '212.971.5353',
+    'business:contact_data:phone_number': '877.885.0705',
   },
 };
 
@@ -154,7 +154,7 @@ export default function RootLayout({
                 latitude: 40.707421,
                 longitude: -74.009224,
               },
-              telephone: '212.971.5353',
+              telephone: '877.885.0705',
               email: 'info@48WallNYC.com',
               priceRange: '$$$',
               maximumAttendeeCapacity: 500,
@@ -254,7 +254,7 @@ export default function RootLayout({
                 "Premier historic event venue in New York City's Financial District, specializing in corporate events, weddings, and private celebrations.",
               contactPoint: {
                 '@type': 'ContactPoint',
-                telephone: '212.971.5353',
+                telephone: '877.885.0705',
                 contactType: 'Sales',
                 email: 'info@48WallNYC.com',
                 availableLanguage: ['English'],

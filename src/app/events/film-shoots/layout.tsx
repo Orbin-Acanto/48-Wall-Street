@@ -70,7 +70,7 @@ export default function FilmShootsLayout({
                 postalCode: '10005',
                 addressCountry: 'US',
               },
-              telephone: '212.971.5353',
+              telephone: '877.885.0705',
               email: 'info@48WallNYC.com',
               url: 'https://www.48wallnyc.com',
             },

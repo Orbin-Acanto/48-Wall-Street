@@ -106,7 +106,7 @@ export default function Footer() {
                     Lobby 2<br />
                     New York, NY 10005
                     <br />
-                    212.971.5353
+                    877.885.0705
                   </p>
                 </div>
               </div>

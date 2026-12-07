@@ -332,4 +332,4 @@ export const clientGuidelinesContent: Section[] = [
 export const documentTitle =
   '48 Wall Street: Event & Show Client Guidelines & Authorization Agreement';
 export const documentIntro =
-  'Please review the following guidelines carefully. These policies are designed to ensure a seamless event experience while preserving this historic property. For questions or assistance, please contact our event team at 212.971.5353.';
+  'Please review the following guidelines carefully. These policies are designed to ensure a seamless event experience while preserving this historic property. For questions or assistance, please contact our event team at 877.885.0705.';

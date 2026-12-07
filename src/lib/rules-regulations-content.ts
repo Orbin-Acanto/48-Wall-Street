@@ -3,7 +3,7 @@ import type { Section } from './client-guidelines-content';
 export const rulesRegulationsDocumentTitle = 'Rules & Regulations';
 
 export const rulesRegulationsDocumentIntro =
-  'Please read all of the following in great detail as you start planning your event. Feel free to contact our event team with any questions or concerns at 212.971.5353.';
+  'Please read all of the following in great detail as you start planning your event. Feel free to contact our event team with any questions or concerns at 877.885.0705.';
 
 export const rulesRegulationsContent: Section[] = [
   {

@@ -120,7 +120,7 @@ export function baseLayout(options: LayoutOptions): string {
           <td style="background:#f7f7f7;border-top:1px solid ${BORDER};padding:28px 40px;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.8;color:${MUTED};">
             <div style="color:${INK};font-size:13px;letter-spacing:1px;text-transform:uppercase;padding-bottom:6px;">48 Wall Street Events</div>
             48 Wall Street, New York, NY 10005<br>
-            NYC: 212.971.5353 &nbsp;&middot;&nbsp; Toll Free: 877.885.0705<br>
+            Toll Free: 877.885.0705<br>
             <a href="${SITE_URL}" style="color:${GOLD};text-decoration:none;">48wallnyc.com</a>
           </td>
         </tr>
@@ -413,7 +413,7 @@ export function packetInvitationEmail(ctx: PacketInvitationContext) {
     <div style="width:40px;height:1px;background:${GOLD};margin:0 auto 16px;font-size:0;line-height:0;">&nbsp;</div>
     <div style="font-family:${SANS};font-size:12px;line-height:1.9;color:#bdbdbd;">
       48 Wall Street, New York, NY 10005<br>
-      NYC <a href="tel:2129715353" style="color:#bdbdbd;text-decoration:none;">212.971.5353</a> &nbsp;&middot;&nbsp; Toll Free <a href="tel:+18778850705" style="color:#bdbdbd;text-decoration:none;">877.885.0705</a><br>
+      Toll Free <a href="tel:+18778850705" style="color:#bdbdbd;text-decoration:none;">877.885.0705</a><br>
       <a href="${SITE_URL}" style="color:${GOLD};text-decoration:none;">48wallnyc.com</a>
     </div>
   </td></tr>

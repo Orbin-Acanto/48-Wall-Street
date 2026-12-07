@@ -70,7 +70,7 @@ export default function NonProfitLayout({
                 postalCode: '10005',
                 addressCountry: 'US',
               },
-              telephone: '212.971.5353',
+              telephone: '877.885.0705',
               email: 'info@48WallNYC.com',
               url: 'https://www.48wallnyc.com',
             },
@@ -286,7 +286,7 @@ export default function NonProfitLayout({
                 name: 'Does 48 Wall Street offer special pricing for non-profit organizations?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'We work closely with non-profit organizations to find pricing structures that fit your budget and mission. Contact us at info@48WallNYC.com or call 212.971.5353 to discuss your event and our available options for charitable organizations.',
+                  text: 'We work closely with non-profit organizations to find pricing structures that fit your budget and mission. Contact us at info@48WallNYC.com or call 877.885.0705 to discuss your event and our available options for charitable organizations.',
                 },
               },
             ],

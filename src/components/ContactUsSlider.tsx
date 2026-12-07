@@ -282,7 +282,7 @@ const ContactUsSlider: React.FC = () => {
           </h2>
           <p className="font-secondary mb-12 text-center text-sm text-gray-600 md:text-base lg:mb-16">
             Please fill out the contact form, email info@48WallNYC.com or call
-            212-971-5353 to schedule a visit.
+            877-885-0705 to schedule a visit.
           </p>
 
           {submitStatus && (

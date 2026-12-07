@@ -70,7 +70,7 @@ const groups: { title: string; faqs: Faq[] }[] = [
     faqs: [
       {
         q: 'How much does it cost to rent an event venue in NYC like 48 Wall Street?',
-        a: 'There is no fixed rental rate at 48 Wall Street: every event is quoted individually. The quote depends on the date, day of the week, event type, guest count and the services you need, such as catering, AV and production. Call 212.971.5353 or email info@48WallNYC.com with your details for pricing.',
+        a: 'There is no fixed rental rate at 48 Wall Street: every event is quoted individually. The quote depends on the date, day of the week, event type, guest count and the services you need, such as catering, AV and production. Call 877.885.0705 or email info@48WallNYC.com with your details for pricing.',
         link: { href: '/proposal', label: 'Build a proposal online' },
       },
       {
@@ -262,7 +262,7 @@ export default function FaqPage() {
           Still have a question?
         </h2>
         <p className="text-lead mb-8">
-          Call 212.971.5353 or email info@48WallNYC.com and the events team will
+          Call 877.885.0705 or email info@48WallNYC.com and the events team will
           help.
         </p>
         <Link href="/contact">

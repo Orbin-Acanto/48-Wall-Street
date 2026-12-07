@@ -142,8 +142,8 @@ function StatusScreen({
         <p className="text-gray-600">{message}</p>
         <p className="mt-6 text-sm text-gray-500">
           Questions? Call our Event Services team at{' '}
-          <a href="tel:2129715353" className="text-primary underline">
-            212.971.5353
+          <a href="tel:+18778850705" className="text-primary underline">
+            877.885.0705
           </a>
           .
         </p>

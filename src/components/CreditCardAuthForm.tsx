@@ -634,8 +634,7 @@ export default function CreditCardAuthForm({
                 CREDIT CARD AUTHORIZATION FORM
               </h1>
               <p className="mt-2 text-center text-sm text-gray-600">
-                48 Wall St • New York, NY 10005 • Toll Free: 877.885.0705 • NYC:
-                212.971.5353
+                48 Wall St • New York, NY 10005 • Toll Free: 877.885.0705
               </p>
             </div>
 
@@ -682,7 +681,6 @@ export default function CreditCardAuthForm({
                   <p>140 Florida St</p>
                   <p>Farmingdale, NY 11735</p>
                   <p>Toll Free: 877.885.0705</p>
-                  <p>NYC: 212.971.5353</p>
                 </div>
               </li>
             </ol>

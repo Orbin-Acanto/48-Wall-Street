@@ -233,10 +233,10 @@ const ContactUs: React.FC = () => {
         </a>
         , or call{' '}
         <a
-          href="tel:+12129715353"
+          href="tel:+18778850705"
           className="hover:text-primary font-bold underline transition-colors"
         >
-          212-971-5353
+          877-885-0705
         </a>{' '}
         to schedule a private site visit with our events team.
       </p>

@@ -28,8 +28,8 @@ const COMPANY = {
   name: '48 Wall Street Events',
   legal: '48 Wall Street Events Inc.',
   address: '48 Wall Street, New York, NY 10005',
-  phone: '212.971.5353',
-  phoneHref: '+12129715353',
+  phone: '877.885.0705',
+  phoneHref: '+18778850705',
   email: 'info@48wallnyc.com',
 };
 

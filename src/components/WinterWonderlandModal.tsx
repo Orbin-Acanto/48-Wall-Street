@@ -1003,10 +1003,10 @@ export default function WinterWonderlandModal({
                           </a>
                           <span className="mx-3 text-sky-300/40">&middot;</span>
                           <a
-                            href="tel:+12129715353"
+                            href="tel:+18778850705"
                             className="transition-colors hover:text-white"
                           >
-                            212.971.5353
+                            877.885.0705
                           </a>
                         </motion.p>
                       </motion.div>
