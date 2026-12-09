@@ -7,6 +7,7 @@ import { LogOut } from 'lucide-react';
 const LINKS = [
   { href: '/admin/document-request', label: 'Document Center' },
   { href: '/admin/floor-plans', label: 'Floor Plans' },
+  { href: '/admin/tutorials', label: 'Tutorials' },
 ];
 
 /** Dark staff-portal header, matching the Document Center's. */
