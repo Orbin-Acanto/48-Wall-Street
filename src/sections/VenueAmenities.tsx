@@ -1,7 +1,8 @@
 'use client';
 
 import CustomButton from '@/components/CustomButton';
-import { amenities } from '@/data';
+import { amenities, homeRooms } from '@/data';
+import RoomTable from '@/components/RoomTable';
 import Image from 'next/image';
 import Link from 'next/link';
 
@@ -72,6 +73,14 @@ export default function VenueAmenities() {
             marble staircase connects both levels and creates natural moments of
             arrival and transition that add to the experience for every guest.
           </p>
+        </div>
+
+        <div className="mt-14">
+          <RoomTable
+            heading="Event Space for 50 to 500 Guests"
+            intro="Planning for 200 guests? The Grand Mezzanine has room for a seated dinner of that size, and the Concourse Vault Level holds 200 for a standing reception."
+            rows={homeRooms}
+          />
         </div>
 
         <div className="mt-12 flex justify-center">

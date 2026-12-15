@@ -247,57 +247,6 @@ export default function NonProfitLayout({
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            mainEntity: [
-              {
-                '@type': 'Question',
-                name: 'Can non-profit organizations host fundraising galas at 48 Wall Street?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'Yes, 48 Wall Street is an ideal venue for non-profit galas, charity fundraisers, and benefit events. Our historic Grand Mezzanine accommodates 350 guests for seated dinners and up to 500 for cocktail receptions, providing a grand setting that inspires generosity and reflects the importance of your cause.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'Does 48 Wall Street support live auction setups for fundraising events?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'Yes. Our full AV and production team through MMEink can set up staging, microphones, screens, and lighting specifically designed to support live auction formats, video presentations, and keynote speeches for fundraising events.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'How many guests can attend a nonprofit gala at 48 Wall Street?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: '48 Wall Street accommodates 50 to 350 guests for seated gala dinners and up to 500 guests for cocktail-style fundraising receptions. Our spaces can be configured to suit a range of event sizes and formats.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'What catering options are available for charity events?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: "Through our partner Tardi's Catering, we offer fully customizable menus for non-profit events, from elegant passed hors d'oeuvres and cocktail receptions to formal multi-course gala dinners with full bar service. We accommodate all dietary requirements.",
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'Does 48 Wall Street offer special pricing for non-profit organizations?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'We work closely with non-profit organizations to find pricing structures that fit your budget and mission. Contact us at info@48WallNYC.com or call 877.885.0705 to discuss your event and our available options for charitable organizations.',
-                },
-              },
-            ],
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
             '@type': 'WebPage',
             name: 'Non-Profit Events',
             description:

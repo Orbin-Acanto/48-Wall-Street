@@ -48,6 +48,11 @@ const groups: { title: string; faqs: Faq[] }[] = [
         link: { href: '/about/floor-plans', label: 'View floor plans' },
       },
       {
+        q: 'Can 48 Wall Street host an event for 200 guests?',
+        a: 'Yes, 200 guests fit in either main space, depending on the format. The Grand Mezzanine Banking Hall seats up to 350, so it suits a seated dinner for 200. The Concourse Vault Level holds 200 for a standing reception.',
+        link: { href: '/contact', label: 'Check a date' },
+      },
+      {
         q: 'Which space is right for my event?',
         a: 'The Grand Mezzanine Banking Hall is the main room for large dinners, galas, conferences and receptions, and the other spaces suit smaller or supporting uses. The Concourse Vault Level is 3,000 sq ft with 14-foot ceilings and divides into six breakout rooms. The Upper Mezzanine overlooks the main hall for cocktails, VIP areas and registration, and The Alexander Hamilton Office is a private room for board meetings and executive dinners.',
         link: {
@@ -166,7 +171,17 @@ const groups: { title: string; faqs: Faq[] }[] = [
       {
         q: 'Does 48 Wall Street host product launches and brand activations?',
         a: 'Yes, the venue hosts product launches, brand activations, press events and experiential marketing events. The 30-foot ceilings and an on-site team for AV, lighting, staging and custom fabrication suit large branded builds.',
-        link: { href: '/gallery', label: 'See past events' },
+        link: { href: '/events/corporate', label: 'Corporate events' },
+      },
+      {
+        q: 'Can I hold a gala at 48 Wall Street?',
+        a: 'Yes, the Grand Mezzanine Banking Hall seats up to 350 guests for a gala dinner or holds 500 for a standing reception. Cocktails can be served on the Concourse Level or the Upper Mezzanine before dinner. Staging, lighting, catering and decor are handled by the partners on site.',
+        link: { href: '/events/galas', label: 'Galas at 48 Wall Street' },
+      },
+      {
+        q: 'Can I book 48 Wall Street for a private party?',
+        a: 'Yes, the venue takes private parties for 50 to 500 guests, including birthdays, anniversaries, Sweet 16s, quinceañeras and engagement parties. The Concourse Vault Level suits parties of up to 200, and the Grand Mezzanine is for larger ones with dinner and dancing.',
+        link: { href: '/events/private-parties', label: 'Private parties' },
       },
       {
         q: 'What happens at 48 Wall Street during the holiday season?',

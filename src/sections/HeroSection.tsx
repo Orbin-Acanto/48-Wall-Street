@@ -60,22 +60,20 @@
 export default function HeroSection() {
   return (
     <section className="relative h-screen w-full overflow-hidden">
-      <video
-        src="/home/videos/landing_hero.mp4"
-        className="absolute inset-0 h-full w-full object-cover"
-        autoPlay
-        muted
-        loop
-        playsInline
-        preload="none"
-        poster="/shared/og/og-home.jpg"
-      />
-      <div className="absolute inset-0 bg-black/40" />
-      <div className="absolute inset-0 flex flex-col items-center justify-center px-6 text-center">
-        <h1 className="sr-only">
-          48 Wall Street, Historic Event Venue in the Financial District, New York City
-        </h1>
+      {/* Chrome skips full-viewport media for LCP, so trim the strip behind the navbar. */}
+      <div className="absolute inset-x-0 top-22 bottom-0 overflow-hidden">
+        <video
+          src="/home/videos/landing_hero.mp4"
+          className="absolute -top-22 left-0 h-screen w-full object-cover"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="none"
+          poster="/home/hero-poster.webp"
+        />
       </div>
+      <div className="absolute inset-0 bg-black/40" />
     </section>
   );
 }

@@ -53,7 +53,6 @@ export default function ImageSection({
           width={1920}
           height={1080}
           className="h-auto w-full"
-          priority
         />
         {/* Dark overlay for text contrast */}
         <div className="from-dark-black/70 via-dark-black/70 to-dark-black/70 absolute inset-0 bg-gradient-to-b"></div>

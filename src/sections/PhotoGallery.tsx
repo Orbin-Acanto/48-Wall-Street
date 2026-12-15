@@ -101,7 +101,6 @@ export default function PhotoGallery({ galleryPhotos }: PhotoGalleryProps) {
                 style={{
                   imageRendering: '-webkit-optimize-contrast',
                 }}
-                priority={index < 4}
               />
             </button>
           ))}

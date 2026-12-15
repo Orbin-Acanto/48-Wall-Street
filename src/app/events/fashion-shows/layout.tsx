@@ -252,65 +252,6 @@ export default function FashionShowsLayout({
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            mainEntity: [
-              {
-                '@type': 'Question',
-                name: 'What makes 48 Wall Street ideal for fashion shows?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: '48 Wall Street features a dramatic grand marble staircase that serves as a perfect runway, 30-foot ceilings with stunning chandeliers, Palladian windows for natural light, and original 1920s architecture that provides a sophisticated backdrop. Our professional lighting and AV systems are designed for fashion presentations and photography.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'How many guests can attend a fashion show at 48 Wall Street?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: '48 Wall Street can accommodate fashion shows for 200-500 guests depending on the runway configuration and seating layout. We can arrange traditional runway seating, standing room presentations, or intimate showcase formats.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'Are there backstage and dressing room facilities available?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'Yes, 48 Wall Street offers multiple areas that can be configured as backstage spaces, dressing rooms, hair and makeup stations, and model preparation areas. Our Banking Hall and Concourse Level provide flexible backstage options adjacent to the main presentation space.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'What lighting and AV equipment is available for fashion shows?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: '48 Wall Street provides professional lighting systems designed for runway shows and fashion photography, state-of-the-art sound systems, multimedia projection capabilities, and technical support. Our in-house event services team ensures seamless production for your fashion event.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'Can 48 Wall Street host New York Fashion Week events?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'Yes, 48 Wall Street has hosted Fashion Week events and is an ideal venue for official and unofficial NYFW presentations. Our historic architecture, professional production capabilities, and prime Financial District location make us a sought-after fashion show venue. Contact us at 1.877.885.0705 to discuss your Fashion Week needs.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'Is catering available for fashion show events?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: '48 Wall Street offers full-service catering through our exclusive vendors for fashion show receptions, after-parties, and VIP gatherings. We can provide cocktail receptions, seated dinners, or custom catering for press and industry events.',
-                },
-              },
-            ],
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
             '@type': 'WebPage',
             name: 'Fashion Shows & Runway Events',
             description:

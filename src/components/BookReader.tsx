@@ -339,9 +339,9 @@ export default function BookReader({
                     width={isMobile ? 350 : 550}
                     height={isMobile ? 500 : 733}
                     size="stretch"
-                    minWidth={isMobile ? 400 : 600}
+                    minWidth={isMobile ? 280 : 600}
                     maxWidth={isMobile ? 640 : 960}
-                    minHeight={isMobile ? 520 : 780}
+                    minHeight={isMobile ? 400 : 780}
                     maxHeight={isMobile ? 880 : 1320}
                     drawShadow={true}
                     flippingTime={1000}

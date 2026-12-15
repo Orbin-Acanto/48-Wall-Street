@@ -252,65 +252,6 @@ export default function BarBatMitzvahsLayout({
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            mainEntity: [
-              {
-                '@type': 'Question',
-                name: 'How many guests can 48 Wall Street accommodate for a Bar or Bat Mitzvah?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: '48 Wall Street can accommodate Bar and Bat Mitzvah celebrations for 50 to 500 guests. The venue offers flexible configurations including intimate gatherings and large celebrations with room for ceremonies, dining, and dancing.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'Can we customize the decor and theme for our Bar/Bat Mitzvah?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'Yes! 48 Wall Street has an extensive inventory with thousands of props and decor options. Whether you want a colorful, modern theme or a classic, elegant celebration, our event planners will help bring your vision to life with customizable decor, lighting, and centerpieces.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'Does 48 Wall Street offer kosher catering for Bar/Bat Mitzvahs?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: '48 Wall Street works with exclusive catering partners who can provide both kosher and non-kosher catering options. We can customize menus to accommodate dietary restrictions and preferences for your Bar or Bat Mitzvah celebration.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'What entertainment options are available for Bar/Bat Mitzvahs?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: '48 Wall Street can coordinate various entertainment options including DJ services, live music, photo booths, karaoke, dancers, and novelty entertainment perfect for teenagers. Our event team works with trusted entertainment vendors to create a fun celebration.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'How far in advance should we book for a Bar or Bat Mitzvah?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'We recommend booking your Bar or Bat Mitzvah 12-18 months in advance, especially for popular dates like spring and fall weekends. This ensures you have your preferred date and gives ample time for planning. Contact us at 1.877.885.0705 to check availability.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'Does the venue provide event planning services?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'Yes, 48 Wall Street provides experienced event planners who specialize in Bar and Bat Mitzvahs. They will help you with every detail from theme selection and decor to catering coordination and timeline planning, ensuring your celebration is stress-free and memorable.',
-                },
-              },
-            ],
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
             '@type': 'WebPage',
             name: 'Bar & Bat Mitzvah Events',
             description:

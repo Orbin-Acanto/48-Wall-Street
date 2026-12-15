@@ -17,6 +17,12 @@ import HolidayPromoBanner from '@/components/HolidayPromoBanner';
 export default function Home() {
   return (
     <main className="min-h-screen">
+      <link
+        rel="preload"
+        as="image"
+        href="/home/hero-poster.webp"
+        fetchPriority="high"
+      />
       {/* Homepage only: the single promo popup for the whole site. */}
       <HolidayPromoBanner />
       <HeroSection />

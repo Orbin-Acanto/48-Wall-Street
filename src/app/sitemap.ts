@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next';
 import { shareableBrochures } from '@/data';
 
+// lastModified is the real day the page changed. Update it when you edit a page.
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.48wallnyc.com';
 
@@ -8,7 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Homepage — highest priority
     {
       url: baseUrl,
-      lastModified: new Date(),
+      lastModified: '2026-12-14',
       changeFrequency: 'weekly',
       priority: 1.0,
     },
@@ -16,49 +17,61 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Core event pages — primary revenue drivers
     {
       url: `${baseUrl}/events/corporate`,
-      lastModified: new Date(),
+      lastModified: '2026-12-14',
       changeFrequency: 'weekly',
       priority: 0.95,
     },
     {
       url: `${baseUrl}/events/conferences`,
-      lastModified: new Date(),
+      lastModified: '2026-12-14',
       changeFrequency: 'weekly',
       priority: 0.95,
     },
     {
+      url: `${baseUrl}/events/galas`,
+      lastModified: '2026-12-14',
+      changeFrequency: 'weekly',
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/events/private-parties`,
+      lastModified: '2026-12-14',
+      changeFrequency: 'weekly',
+      priority: 0.9,
+    },
+    {
       url: `${baseUrl}/events/holiday-events`,
-      lastModified: new Date(),
+      lastModified: '2026-12-14',
       changeFrequency: 'weekly',
       priority: 0.9,
     },
     {
       url: `${baseUrl}/events/non-profit`,
-      lastModified: new Date(),
+      lastModified: '2026-12-14',
       changeFrequency: 'weekly',
       priority: 0.9,
     },
     {
       url: `${baseUrl}/events/bar-bat-mitzvahs`,
-      lastModified: new Date(),
+      lastModified: '2026-12-14',
       changeFrequency: 'weekly',
       priority: 0.9,
     },
     {
       url: `${baseUrl}/events/weddings`,
-      lastModified: new Date(),
+      lastModified: '2026-12-14',
       changeFrequency: 'weekly',
       priority: 0.9,
     },
     {
       url: `${baseUrl}/events/fashion-shows`,
-      lastModified: new Date(),
+      lastModified: '2026-12-14',
       changeFrequency: 'weekly',
       priority: 0.85,
     },
     {
       url: `${baseUrl}/events/film-shoots`,
-      lastModified: new Date(),
+      lastModified: '2026-12-14',
       changeFrequency: 'weekly',
       priority: 0.85,
     },
@@ -66,37 +79,37 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Venue spaces — high value for search
     {
       url: `${baseUrl}/spaces/grand-mezzanine`,
-      lastModified: new Date(),
+      lastModified: '2026-11-23',
       changeFrequency: 'monthly',
       priority: 0.9,
     },
     {
       url: `${baseUrl}/spaces/concourse-level`,
-      lastModified: new Date(),
+      lastModified: '2026-12-14',
       changeFrequency: 'monthly',
       priority: 0.85,
     },
     {
       url: `${baseUrl}/spaces/banking-hall`,
-      lastModified: new Date(),
+      lastModified: '2026-11-23',
       changeFrequency: 'monthly',
       priority: 0.85,
     },
     {
       url: `${baseUrl}/spaces/upper-mezzanine`,
-      lastModified: new Date(),
+      lastModified: '2026-11-23',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/spaces/5th-floor`,
-      lastModified: new Date(),
+      lastModified: '2026-11-23',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/spaces/hamilton-room`,
-      lastModified: new Date(),
+      lastModified: '2026-11-23',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
@@ -104,19 +117,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Services
     {
       url: `${baseUrl}/services/production`,
-      lastModified: new Date(),
+      lastModified: '2026-12-07',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/services/catering`,
-      lastModified: new Date(),
+      lastModified: '2026-12-07',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/services/rentals`,
-      lastModified: new Date(),
+      lastModified: '2026-12-07',
       changeFrequency: 'monthly',
       priority: 0.75,
     },
@@ -124,50 +137,50 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Supporting pages
     {
       url: `${baseUrl}/about`,
-      lastModified: new Date(),
+      lastModified: '2026-12-07',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/gallery`,
-      lastModified: new Date(),
+      lastModified: '2026-12-07',
       changeFrequency: 'weekly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/location`,
-      lastModified: new Date(),
+      lastModified: '2026-12-14',
       changeFrequency: 'monthly',
       priority: 0.75,
     },
     {
       url: `${baseUrl}/contact`,
-      lastModified: new Date(),
+      lastModified: '2026-12-07',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/faq`,
-      lastModified: new Date(),
+      lastModified: '2026-12-14',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/proposal`,
-      lastModified: new Date(),
+      lastModified: '2026-11-23',
       changeFrequency: 'monthly',
       priority: 0.75,
     },
     {
       url: `${baseUrl}/rentals`,
-      lastModified: new Date(),
+      lastModified: '2026-12-07',
       changeFrequency: 'monthly',
       priority: 0.7,
     },
 
     {
       url: `${baseUrl}/vendors`,
-      lastModified: new Date(),
+      lastModified: '2026-11-23',
       changeFrequency: 'monthly',
       priority: 0.7,
     },
@@ -175,37 +188,37 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // About sub-pages
     {
       url: `${baseUrl}/about/virtual-tour`,
-      lastModified: new Date(),
+      lastModified: '2026-12-07',
       changeFrequency: 'monthly',
       priority: 0.7,
     },
     {
       url: `${baseUrl}/about/floor-plans`,
-      lastModified: new Date(),
+      lastModified: '2026-12-14',
       changeFrequency: 'monthly',
       priority: 0.7,
     },
     {
       url: `${baseUrl}/about/digital-brochure`,
-      lastModified: new Date(),
+      lastModified: '2026-12-07',
       changeFrequency: 'monthly',
       priority: 0.65,
     },
     {
       url: `${baseUrl}/about/event-video`,
-      lastModified: new Date(),
+      lastModified: '2026-12-07',
       changeFrequency: 'monthly',
       priority: 0.65,
     },
     {
       url: `${baseUrl}/about/customize-plan`,
-      lastModified: new Date(),
+      lastModified: '2026-12-07',
       changeFrequency: 'yearly',
       priority: 0.6,
     },
     {
       url: `${baseUrl}/about/rules-regulations`,
-      lastModified: new Date(),
+      lastModified: '2026-12-07',
       changeFrequency: 'yearly',
       priority: 0.4,
     },
@@ -213,13 +226,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Brochures
     {
       url: `${baseUrl}/flipbook`,
-      lastModified: new Date(),
+      lastModified: '2026-11-23',
       changeFrequency: 'monthly',
       priority: 0.5,
     },
     ...Object.keys(shareableBrochures).map((slug) => ({
       url: `${baseUrl}/b/${slug}`,
-      lastModified: new Date(),
+      lastModified: '2026-08-20',
       changeFrequency: 'monthly' as const,
       priority: 0.6,
     })),

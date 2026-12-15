@@ -16,6 +16,7 @@ import { emptyFashionVenue, services as defaultServices } from '@/data';
 import EmptyPhotoGallery from './EmptyPhotoGallery';
 import ClientLogos, { ClientLogo } from './ClientLogos';
 import BookReader from './BookReader';
+import RoomTable, { RoomTableProps } from './RoomTable';
 
 export interface ServiceItem {
   title: string;
@@ -55,6 +56,8 @@ export interface EventShowcaseProps {
    * section. Used for page-specific features such as the holiday themes.
    */
   afterBrochure?: React.ReactNode;
+  rooms?: RoomTableProps;
+  related?: { label: string; href: string; text: string }[];
 }
 
 export default function EventDetails({
@@ -72,6 +75,8 @@ export default function EventDetails({
   clientLogos,
   brochure,
   afterBrochure,
+  rooms,
+  related,
 }: EventShowcaseProps) {
   const [lightboxIndex, setLightboxIndex] = useState(-1);
   const { ref: heroRef, y: heroY } = useParallax(['0%', '-12%']);
@@ -80,6 +85,23 @@ export default function EventDetails({
 
   return (
     <div className="mt-16 min-h-screen bg-white text-gray-900 md:mt-10">
+      {/* Built from the visible questions so the schema always matches them. */}
+      {info?.length > 0 && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'FAQPage',
+              mainEntity: info.map((item) => ({
+                '@type': 'Question',
+                name: item.heading,
+                acceptedAnswer: { '@type': 'Answer', text: item.body },
+              })),
+            }),
+          }}
+        />
+      )}
       {/* HERO */}
       <section ref={heroRef} className="relative isolate">
         {/* Decorative gradient */}
@@ -304,6 +326,12 @@ export default function EventDetails({
           </div>
         )}
       </div>
+
+      {rooms && (
+        <section className="bg-white px-4 pt-6 pb-16 md:pb-20">
+          <RoomTable {...rooms} />
+        </section>
+      )}
 
       {/* FEATURE STRIP */}
       {servicesVariant === 'sections' ? (
@@ -612,6 +640,31 @@ export default function EventDetails({
                 ))}
               </div>
             </div>
+          </div>
+        </section>
+      )}
+
+      {related && related.length > 0 && (
+        <section className="bg-white px-4 py-12 md:py-20">
+          <div className="mx-auto max-w-5xl">
+            <h2 className="font-primary text-primary mb-8 text-center text-3xl leading-tight uppercase md:text-4xl">
+              Related Events and Spaces
+            </h2>
+            <ul className="grid gap-6 md:grid-cols-3">
+              {related.map((item) => (
+                <li key={item.href} className="border border-gray-200 p-6">
+                  <Link
+                    href={item.href}
+                    className="font-secondary text-dark-black hover:text-primary text-lg font-medium transition-colors duration-300"
+                  >
+                    {item.label}
+                  </Link>
+                  <p className="font-secondary mt-2 text-sm leading-relaxed text-gray-700">
+                    {item.text}
+                  </p>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
       )}

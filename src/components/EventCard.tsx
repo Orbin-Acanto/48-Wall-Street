@@ -90,6 +90,7 @@ export const EventCard: React.FC<EventCardProps> = ({
                   key={currentImageIndex}
                   src={event.images[currentImageIndex]}
                   alt={`${event.title} - Image ${currentImageIndex + 1}`}
+                  loading="lazy"
                   className="h-full w-full object-cover"
                   initial={{ opacity: 0, scale: 1.1 }}
                   animate={{ opacity: 1, scale: 1 }}

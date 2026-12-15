@@ -72,7 +72,7 @@ export default function CateringSection() {
           alt="Cocktails with city view"
           fill
           className="object-cover"
-          priority
+          sizes="100vw"
         />
         {/* Gradient overlay */}
         <div className="from-whitesmoke to-whitesmoke absolute inset-0 bg-gradient-to-b via-transparent"></div>

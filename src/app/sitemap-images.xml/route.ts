@@ -78,10 +78,9 @@ const imageEntries: Array<{
         caption: 'Theater-style conference configuration at 48 Wall Street',
       },
       {
-        loc: `${baseUrl}/gallery/corporate/corporate-02.jpg`,
-        title: 'Corporate Gala Dinner, 48 Wall Street NYC',
-        caption:
-          'Gala dinner setup at 48 Wall Street historic corporate event venue',
+        loc: `${baseUrl}/gallery/corporate/corporate-13.jpg`,
+        title: 'Corporate Panel Stage, 48 Wall Street NYC',
+        caption: 'Panel stage with screens and round tables under pink light',
       },
     ],
   },
@@ -89,14 +88,45 @@ const imageEntries: Array<{
     loc: `${baseUrl}/events/conferences`,
     images: [
       {
-        loc: `${baseUrl}/gallery/corporate/corporate-05.jpg`,
+        loc: `${baseUrl}/gallery/corporate/corporate-14.jpg`,
         title: 'Conference Venue NYC, 48 Wall Street Financial District',
-        caption: 'Industry conference in the Grand Mezzanine at 48 Wall Street',
+        caption: 'Rows of chairs facing a conference stage in the banking hall',
       },
       {
         loc: `${baseUrl}/gallery/corporate/corporate-06.jpg`,
         title: 'Meeting Space Financial District, 48 Wall Street NYC',
         caption: 'Professional conference setup with full AV at 48 Wall Street',
+      },
+    ],
+  },
+  {
+    loc: `${baseUrl}/events/galas`,
+    images: [
+      {
+        loc: `${baseUrl}/gallery/corporate/corporate-31.jpg`,
+        title: 'Gala Dinner at 48 Wall Street NYC',
+        caption:
+          'Gala tables with gold chargers and dark linens under a chandelier',
+      },
+      {
+        loc: `${baseUrl}/gallery/non/nonprofit-05.jpg`,
+        title: 'Banking Hall Set for a Gala, 48 Wall Street',
+        caption: 'Banking hall set for a gala dinner with amber uplighting',
+      },
+    ],
+  },
+  {
+    loc: `${baseUrl}/events/private-parties`,
+    images: [
+      {
+        loc: `${baseUrl}/gallery/bar/bar-11.jpg`,
+        title: 'Private Party Setup at 48 Wall Street NYC',
+        caption: 'Party tables with feather centerpieces beside a dance floor',
+      },
+      {
+        loc: `${baseUrl}/gallery/bar/bar-09.jpg`,
+        title: 'Party Entrance, 48 Wall Street Marble Staircase',
+        caption: 'Red carpet leading to the double marble staircase',
       },
     ],
   },

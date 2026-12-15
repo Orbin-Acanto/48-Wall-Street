@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Corporate Event Venue Wall Street',
+  title: 'Corporate Event Venue & Spaces in NYC',
   description:
-    'Host your next business event at 48 Wall Street, a historic Lower Manhattan corporate event venue for conferences, meetings and executive events.',
+    'Corporate event spaces in NYC for 50 to 500 guests: a 9,000 sq ft hall, six breakout rooms, in-house catering and AV in the Financial District.',
   keywords:
     'corporate event venue NYC, Manhattan conference space, Financial District meeting venue, corporate meeting space NYC, business event venue Manhattan, product launch venue NYC, company event space, corporate holiday party venue, business conference NYC, Wall Street meeting space, executive event venue, corporate gathering space NYC, team building venue Manhattan, sales kickoff venue, board meeting space NYC, company town hall venue, corporate event space NYC, corporate venue rental NYC, company event venue Manhattan, corporate event venues near me, business event space NYC, corporate offsite venue NYC, town hall venue NYC, sales kickoff venue NYC, investor day venue NYC, client reception venue Manhattan, corporate event venue 500 guests NYC, where to host a corporate event in NYC, FiDi corporate event space',
   openGraph: {
@@ -243,57 +243,6 @@ export default function CorporateEventsLayout({
             ],
             publicAccess: true,
             smokingAllowed: false,
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            mainEntity: [
-              {
-                '@type': 'Question',
-                name: 'What types of corporate events can 48 Wall Street accommodate?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: '48 Wall Street accommodates all types of corporate events including board meetings, conferences, product launches, company town halls, sales kickoffs, team building events, corporate holiday parties, networking events, and executive dinners. Our flexible spaces can be configured for groups of 50 to 500 attendees.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'What AV equipment is available for corporate meetings?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: '48 Wall Street offers state-of-the-art audiovisual equipment including professional projectors, large screens, sound systems, wireless microphones, stage lighting, presentation technology, and high-speed WiFi throughout the venue. Our technical team provides full support for seamless presentations.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'Does 48 Wall Street have breakout rooms for conferences?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'Yes, our Concourse Level can be divided into 6 smaller breakout rooms, perfect for workshops, team sessions, and concurrent meetings during conferences. The Grand Mezzanine and Banking Hall can also be configured for various breakout needs.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'Is catering included for corporate events?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: '48 Wall Street offers full-service catering through our exclusive vendors. We can provide breakfast meetings, working lunches, formal dinners, and cocktail receptions with customizable menus to suit your corporate event needs and dietary requirements.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'How far in advance should we book for a corporate event?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'We recommend booking corporate events 3-6 months in advance, especially for popular dates and peak business seasons. However, we can often accommodate shorter timelines depending on availability. Contact us at 1.877.885.0705 to check availability.',
-                },
-              },
-            ],
           }),
         }}
       />

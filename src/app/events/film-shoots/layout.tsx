@@ -278,65 +278,6 @@ export default function FilmShootsLayout({
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            mainEntity: [
-              {
-                '@type': 'Question',
-                name: 'What makes 48 Wall Street a good filming location?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: '48 Wall Street is a historic 1927 Bank of New York building with stunning original architecture including a grand marble staircase, 30-foot ceilings with chandeliers, Palladian windows, and authentic period details. The location is perfect for financial dramas, period pieces, and contemporary productions requiring elegant, sophisticated backdrops.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'What types of productions can film at 48 Wall Street?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: '48 Wall Street accommodates feature films, television series, commercials, music videos, photo shoots, and documentary productions. Our versatile historic spaces work for period pieces, financial dramas, fashion shoots, and contemporary productions of all sizes.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'Are there holding areas for cast and crew?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'Yes, 48 Wall Street offers multiple spacious areas that can serve as cast holding, crew base camp, wardrobe, hair/makeup stations, and equipment storage. Our Concourse Level and Banking Hall provide flexible spaces adjacent to main filming areas.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'What are the filming hours at 48 Wall Street?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: '48 Wall Street offers flexible filming hours to accommodate production schedules including day shoots, night shoots, and extended hours. We work with production teams to coordinate timing that meets their needs. Contact us at 1.877.885.0705 to discuss your production schedule.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'Does 48 Wall Street provide production support?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'Yes, 48 Wall Street provides on-site support staff to assist with production coordination, building access, technical needs, and logistics. We work closely with location managers and production teams to ensure smooth, efficient filming.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'How do I book 48 Wall Street for a film or TV shoot?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: "To book 48 Wall Street for filming, contact us at 1.877.885.0705 or email info@48WallNYC.com. We'll arrange a location scout, discuss your production needs, provide rate information, and coordinate all details with your location manager and production team.",
-                },
-              },
-            ],
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
             '@type': 'WebPage',
             name: 'Film & TV Production Location',
             description:

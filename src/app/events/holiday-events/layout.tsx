@@ -4,14 +4,13 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   // A root layout template appends "| 48 Wall Street NYC", so keep this short
   // enough that the combined title survives Google's ~60 character truncation.
-  title: 'Holiday Events, Private Dinners & Speakeasy',
+  title: 'Corporate Holiday Party Venue NYC',
   description:
-    'Book a private dinner from $500 per person, plan a holiday party, or host the Hidden Holiday Speakeasy at 48 Wall Street.',
+    'Corporate holiday party venue in NYC for 50 to 500 guests, plus a speakeasy in the bank vault and private dinners from $500 per person.',
   keywords:
     'holiday speakeasy NYC, private speakeasy event NYC, winter wonderland event space NYC, private dinner Wall Street, intimate private dining NYC, holiday party venue NYC, corporate holiday party Manhattan, company holiday event venue, Christmas party venue NYC, holiday gala venue, end of year party venue NYC, corporate holiday celebration, holiday party space Manhattan, Financial District holiday venue, office holiday party NYC, seasonal event venue, holiday networking event, company Christmas party venue, holiday party with catering NYC, Manhattan holiday venue, holiday party venue rental NYC, corporate christmas party venue Manhattan, holiday party venues near me, company holiday party space NYC, winter party venue NYC, holiday party venue 500 guests NYC, December event venue NYC, festive event space Manhattan',
   openGraph: {
-    title:
-      'Holiday Events at 48 Wall Street | Private Dinners, Speakeasy',
+    title: 'Corporate Holiday Party Venue NYC | 48 Wall Street',
     description:
       'Book an exclusive private dinner from $500 per person, plan your holiday party, or host the Hidden Holiday Speakeasy in the 1927 bank vault.',
     url: 'https://www.48wallnyc.com/events/holiday-events',
@@ -243,89 +242,6 @@ export default function HolidayEventsLayout({
             ],
             publicAccess: true,
             smokingAllowed: false,
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            mainEntity: [
-              {
-                '@type': 'Question',
-                name: 'How do I book a private dinner at 48 Wall Street?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'The Alexander Hamilton Private Dinner can be reserved online at 48wallnyc.com. It costs $500 per person, plus a 24% administrative fee and 8.875% New York sales tax, so a party of six pays $4,050.15 in total. The room seats 4 to 8 guests and is never shared. Two hour seatings begin at 4pm, 6pm or 8pm on Mondays, Tuesdays and Saturdays from September 23 to December 30, 2026.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'What is the Hidden Holiday Speakeasy at 48 Wall Street?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'The Hidden Holiday Speakeasy is a Prohibition inspired private event space in The Vault, the original 1927 bank vault level beneath the Banking Hall. It features a custom wooden bar, premium craft cocktails, authentic barrel highboy tables, plush lounge seating, a black and white dance floor and professional entertainment. It holds up to 200 guests and is available from November 1, 2026 for corporate holiday celebrations, client appreciation events and private receptions.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'What is the cancellation policy for holiday bookings at 48 Wall Street?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'Cancel 48 hours or more before your start time for a full refund. Cancellations inside 48 hours are non refundable. 48 Wall Street may cancel up to 24 hours before for operational or safety reasons, in which case you receive a full refund. Your reservation is held for 24 hours while the credit card authorization is completed; if it is not completed in that time the slot is released automatically and nothing is charged.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'What types of holiday events can 48 Wall Street accommodate?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: "48 Wall Street accommodates all types of holiday events including corporate holiday parties, company Christmas celebrations, seasonal galas, end-of-year parties, holiday networking events, Hanukkah celebrations, New Year's Eve events, and winter social gatherings for 50-500 guests.",
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'Can 48 Wall Street provide festive holiday decorations?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'Yes, 48 Wall Street offers customizable holiday decorations and seasonal theming. Our venue already features stunning architecture with chandeliers and elegant details, and we can add festive decor including holiday lighting, seasonal arrangements, themed centerpieces, and custom decorations to match your celebration style.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'Is holiday catering available at 48 Wall Street?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: '48 Wall Street provides full-service holiday catering through our exclusive vendors. We offer seasonal menus, holiday-themed dishes, cocktail receptions, formal dinners, buffet options, dessert bars, and full bar service with festive cocktails. Menus can be customized for dietary restrictions and preferences.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'When should we book for a corporate holiday party?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'Holiday party dates book quickly, especially November and December. We recommend booking your corporate holiday event 6-12 months in advance to secure your preferred date. Popular dates for holiday parties include early to mid-December weekdays and weekends. Contact us at 1.877.885.0705 to check availability.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'What entertainment options are available for holiday parties?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: '48 Wall Street can coordinate various holiday entertainment including DJ services with holiday music, live bands, photo booths with holiday props, corporate entertainment, networking activities, and holiday-themed games. Our event team works with trusted entertainment vendors to create the perfect festive atmosphere.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'How many guests can attend a holiday party at 48 Wall Street?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: '48 Wall Street can accommodate holiday parties for 50 to 500 guests. We offer flexible configurations including cocktail receptions, seated dinners, buffet-style service, and mixed layouts with dining and mingling areas. Our Grand Mezzanine and Concourse Level provide versatile spaces for events of all sizes.',
-                },
-              },
-            ],
           }),
         }}
       />

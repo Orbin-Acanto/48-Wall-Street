@@ -104,13 +104,13 @@ export default function FloorPlansPage() {
             <div className="flex items-center gap-2 bg-white/10 px-6 py-3 backdrop-blur-md">
               <Users className="text-primary h-5 w-5" />
               <span className="font-secondary text-whitesmoke text-sm">
-                Up to 700 guests
+                Up to 500 guests
               </span>
             </div>
             <div className="flex items-center gap-2 bg-white/10 px-6 py-3 backdrop-blur-md">
               <Maximize2 className="text-primary h-5 w-5" />
               <span className="font-secondary text-whitesmoke text-sm">
-                30,000 total sq ft
+                12,500 total sq ft
               </span>
             </div>
             <div className="flex items-center gap-2 bg-white/10 px-6 py-3 backdrop-blur-md">
@@ -127,12 +127,12 @@ export default function FloorPlansPage() {
       <section className="sticky top-0 z-40 bg-white shadow-lg">
         <div className="mx-auto max-w-7xl px-6 py-4">
           <div className="flex flex-wrap items-center justify-between gap-4">
-            <div className="flex gap-3">
+            <div className="flex max-w-full gap-3 overflow-x-auto">
               {floors.map((floor) => (
                 <button
                   key={floor.id}
                   onClick={() => setActiveFloor(floor.id)}
-                  className={`font-secondary cursor-pointer px-6 py-3 text-sm font-semibold tracking-wider uppercase transition-all ${
+                  className={`font-secondary shrink-0 cursor-pointer px-6 py-3 text-sm font-semibold tracking-wider uppercase transition-all ${
                     activeFloor === floor.id
                       ? 'bg-primary hover:bg-primary/80 text-white shadow-lg'
                       : 'bg-whitesmoke hover:text-whitesmoke hover:bg-primary text-gray-600'

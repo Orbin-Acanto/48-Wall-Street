@@ -62,7 +62,7 @@ export const testimonials: Testimonial[] = [
 export const amenities: Amenity[] = [
   {
     icon: '/shared/icons/square-icon.svg',
-    title: '30,000 SQFT.',
+    title: '12,500 SQFT.',
     description: 'Usable Space',
   },
   {
@@ -94,14 +94,34 @@ export const amenities: Amenity[] = [
 ];
 
 export const photos: Photo[] = [
-  { src: '/gallery/gallery-04.jpg', alt: 'Wedding celebration', span: 'small' },
-  { src: '/gallery/gallery-03.jpg', alt: 'Wedding celebration', span: 'tall' },
-  { src: '/gallery/gallery-02.jpg', alt: 'Wedding celebration', span: 'large' },
-  { src: '/gallery/gallery-05.webp', alt: 'Wedding celebration', span: 'tall' },
-  { src: '/gallery/gallery-06.jpg', alt: 'Wedding celebration', span: 'wide' },
+  {
+    src: '/gallery/gallery-04.jpg',
+    alt: 'Chess boards set on long tables with national flags in the banking hall',
+    span: 'small',
+  },
+  {
+    src: '/gallery/gallery-03.jpg',
+    alt: 'Cocktail tables and large screens lit green and pink in the banking hall',
+    span: 'tall',
+  },
+  {
+    src: '/gallery/gallery-02.jpg',
+    alt: 'Guests at round tables watching a panel discussion on stage',
+    span: 'large',
+  },
+  {
+    src: '/gallery/gallery-05.webp',
+    alt: 'Gala dinner tables with navy linens under blue light',
+    span: 'tall',
+  },
+  {
+    src: '/gallery/gallery-06.jpg',
+    alt: 'Rows of chairs facing a conference stage under a chandelier',
+    span: 'wide',
+  },
   {
     src: '/gallery/corporate/corporate-03.jpg',
-    alt: 'Wedding celebration',
+    alt: 'Two speakers in armchairs on a conference stage',
     span: 'small',
   },
 ];
@@ -231,6 +251,9 @@ export const navItems: NavItem[] = [
     href: '/events/corporate',
     dropdown: [
       { name: 'Corporate Events', href: '/events/corporate' },
+      { name: 'Conferences', href: '/events/conferences' },
+      { name: 'Galas', href: '/events/galas' },
+      { name: 'Private Parties', href: '/events/private-parties' },
       { name: 'Fashion Shows', href: '/events/fashion-shows' },
       { name: 'Film & TV Shoots', href: '/events/film-shoots' },
       { name: 'Non-Profit Events', href: '/events/non-profit' },
@@ -311,6 +334,10 @@ export const footerLinks = {
   ],
   events: [
     { name: 'Corporate Events', href: '/events/corporate' },
+    { name: 'Conferences', href: '/events/conferences' },
+    { name: 'Galas', href: '/events/galas' },
+    { name: 'Private Parties', href: '/events/private-parties' },
+    { name: 'Holiday Events', href: '/events/holiday-events' },
     { name: 'Fashion Shows', href: '/events/fashion-shows' },
     { name: 'Non-Profit Events', href: '/events/non-profit' },
     { name: 'Weddings', href: '/events/weddings' },
@@ -391,7 +418,7 @@ export const locations = [
     ],
     image: '/about/gallery-04.jpg',
     type: 'Discover Breakout Spaces',
-    sqft: '3,500 sq ft',
+    sqft: '3,000 sq ft',
   },
 ];
 
@@ -1586,7 +1613,7 @@ export const layouts = [
   {
     id: 'cocktail',
     name: 'Cocktail Reception',
-    capacity: 600,
+    capacity: 500,
     description: 'Standing reception with high-top tables and lounge areas',
     icon: Users,
   },
@@ -1638,9 +1665,9 @@ export const floors = [
   {
     id: 'second',
     name: 'Grand Mezzanine',
-    size: '8,500 sq ft',
-    capacity: { max: 500, seated: 350, cocktail: 600 },
-    ceiling: '18 ft',
+    size: '9,000 sq ft',
+    capacity: { max: 500, seated: 350, cocktail: 500 },
+    ceiling: '30 ft',
     features: [
       'Grand dual marble staircase',
       'Oversized Crystal chandeliers',
@@ -1698,8 +1725,8 @@ export const floors = [
   {
     id: 'third',
     name: 'Concourse Level',
-    size: '6,000 sq ft',
-    capacity: { max: 300, seated: 200, cocktail: 400 },
+    size: '3,000 sq ft',
+    capacity: { max: 200, seated: 150, cocktail: 200 },
     ceiling: '14 ft',
     features: [
       'Divisible into 6 breakout rooms',
@@ -1850,13 +1877,67 @@ export const nonProfitClientLogos = [
   { src: '/clients/non-profit/ymca.jpg', name: 'YMCA' },
 ];
 
+// One place for room sizes and capacities, so every table agrees.
+const roomFacts = {
+  mezzanine: {
+    name: 'Grand Mezzanine Banking Hall',
+    href: '/spaces/grand-mezzanine',
+    size: '9,000 sq ft, 30-foot ceilings',
+    seated: '350',
+    standing: '500',
+  },
+  concourse: {
+    name: 'Concourse Vault Level',
+    href: '/spaces/concourse-level',
+    size: '3,000 sq ft, 14-foot ceilings',
+    seated: '150',
+    standing: '200',
+  },
+  upper: {
+    name: 'Upper Mezzanine',
+    href: '/spaces/upper-mezzanine',
+    size: 'Overlooks the banking hall',
+    seated: 'Ask us',
+    standing: 'Ask us',
+  },
+  ballroom: {
+    name: 'Alexander Hamilton Ballroom',
+    href: '/spaces/5th-floor',
+    size: '14,444 sq ft, fifth floor',
+    seated: 'Ask us',
+    standing: 'Ask us',
+  },
+  office: {
+    name: 'The Alexander Hamilton Office',
+    href: '/spaces/hamilton-room',
+    size: 'Private room overlooking Wall Street',
+    seated: '4 to 8 for dinner',
+    standing: 'Ask us',
+  },
+};
+
+export const homeRooms = [
+  {
+    ...roomFacts.mezzanine,
+    use: 'The main hall for galas, weddings, conferences and receptions.',
+  },
+  {
+    ...roomFacts.concourse,
+    use: 'Six breakout rooms, or one room for cocktails and smaller parties.',
+  },
+  {
+    ...roomFacts.office,
+    use: 'Board meetings, private dinners and VIP receptions.',
+  },
+];
+
 export const weddingData: EventShowcaseProps = {
   brochure: generalBrochure,
-  title: 'Historic Wedding Venue in Lower Manhattan',
+  title: "Historic Wedding Venue in NYC's Financial District",
   subtitle: 'A Timeless Setting for the Beginning of Forever',
   servicesVariant: 'sections',
   description:
-    'Some venues simply host a wedding. 48 Wall Street becomes part of your love story.\n\nOriginally built in 1927 as the Bank of New York and Trust Company, this landmark destination offers a level of grandeur, romance, and historic elegance that modern ballrooms simply cannot recreate. From the moment your guests arrive, they are welcomed into a breathtaking setting defined by soaring 30-foot ceilings, a grand marble staircase, Palladian windows, original crystal chandeliers, and timeless architectural details in the heart of Lower Manhattan.\n\nWhether you envision an intimate ceremony, a black-tie seated dinner, a lavish cocktail reception, or a full-scale wedding celebration, 48 Wall Street provides an extraordinary canvas for a day that feels deeply personal and unforgettable. Our experienced hospitality, culinary, design, and production teams thoughtfully curate every detail, from ceremony flow and floral design to lighting, entertainment, dining, and the final send-off.\n\nAt 48 Wall Street, your wedding is more than an event. It is a beautifully orchestrated experience where history, elegance, and modern luxury come together to create moments you and your guests will remember for a lifetime.',
+    "48 Wall Street is a historic wedding venue in New York City's Financial District for 50 to 500 guests. You can hold the ceremony, cocktail hour and reception in one building, with up to 350 guests seated for dinner in a 1927 banking hall.\n\nOriginally built in 1927 as the Bank of New York and Trust Company, this landmark destination offers a level of grandeur, romance, and historic elegance that modern ballrooms simply cannot recreate. From the moment your guests arrive, they are welcomed into a breathtaking setting defined by soaring 30-foot ceilings, a grand marble staircase, Palladian windows, original crystal chandeliers, and timeless architectural details in the heart of Lower Manhattan.\n\nWhether you envision an intimate ceremony, a black-tie seated dinner, a lavish cocktail reception, or a full-scale wedding celebration, 48 Wall Street provides an extraordinary canvas for a day that feels deeply personal and unforgettable. Our experienced hospitality, culinary, design, and production teams thoughtfully curate every detail, from ceremony flow and floral design to lighting, entertainment, dining, and the final send-off.\n\nAt 48 Wall Street, your wedding is more than an event. It is a beautifully orchestrated experience where history, elegance, and modern luxury come together to create moments you and your guests will remember for a lifetime.",
   images: [
     {
       src: '/events/wedding/gallery-01.jpg',
@@ -1898,7 +1979,47 @@ export const weddingData: EventShowcaseProps = {
     { value: '30+', label: 'Years of Experience' },
     { value: '500', label: 'Guest Capacity' },
   ],
+  rooms: {
+    heading: 'Where Each Part of a 48 Wall Street Wedding Happens',
+    intro:
+      'Use the main hall for dinner and dancing, then choose a second space for the ceremony or cocktail hour.',
+    rows: [
+      {
+        ...roomFacts.mezzanine,
+        use: 'Dinner and dancing, or the ceremony with an entrance on the marble staircase.',
+      },
+      {
+        ...roomFacts.concourse,
+        use: 'A separate cocktail hour while the main hall is set for dinner.',
+      },
+      {
+        ...roomFacts.upper,
+        use: 'Cocktails and photos with a view over the hall.',
+      },
+    ],
+  },
+  related: [
+    {
+      label: 'Wedding catering',
+      href: '/services/catering',
+      text: "Menus by Tardi's Catering, including kosher, halal, vegan and gluten-free options.",
+    },
+    {
+      label: 'Engagement parties and private events',
+      href: '/events/private-parties',
+      text: 'Celebrations before the wedding, from the Vault to the main hall.',
+    },
+    {
+      label: 'Location and directions',
+      href: '/location',
+      text: 'Subway stations, parking garages and hotels near 48 Wall Street.',
+    },
+  ],
   info: [
+    {
+      heading: 'How much does it cost to have a wedding at 48 Wall Street?',
+      body: 'Every wedding at 48 Wall Street is quoted individually, so there is no fixed package price. The quote depends on your date, day of the week, guest count, menu, and the decor and production you want. Call 877.885.0705 or send an inquiry with those details to get a price.',
+    },
     {
       heading: 'How many guests can 48 Wall Street accommodate for a wedding?',
       body: 'The Grand Mezzanine Banking Hall seats up to 350 guests for a formal dinner reception and accommodates up to 500 for a cocktail style celebration. The Concourse Level can serve as a separate cocktail hour or breakout space, giving you additional flexibility in how you use the venue.',
@@ -1950,23 +2071,23 @@ export const corporateData: EventShowcaseProps = {
   subtitle: 'Where Business, Innovation & Excellence Come Together',
   servicesVariant: 'sections',
   description:
-    "The most successful corporate events begin with an exceptional setting. At 48 Wall Street, your meeting, conference, or executive gathering takes place within one of New York City's most prestigious historic landmarks, a venue where timeless architecture, modern technology, and world-class hospitality create an experience that reflects the importance of your organization.\n\nOriginally built in 1927 as the Bank of New York & Trust Company, 48 Wall Street has long stood as a symbol of leadership, commerce, and financial excellence. Today, its magnificent Banking Hall continues that legacy by hosting executive conferences, investor meetings, annual general meetings, product launches, leadership summits, client receptions, shareholder events, award ceremonies, and corporate celebrations in an environment unlike any traditional hotel ballroom or convention center.\n\nFrom intimate executive board meetings to conferences accommodating hundreds of attendees, our versatile event spaces are supported by a full-service team dedicated to flawless execution. We provide comprehensive event planning, award-winning culinary experiences, audiovisual production, intelligent lighting, staging, scenic fabrication, branding, registration services, entertainment, and on-site event management, ensuring every detail is executed with precision and professionalism.\n\nWith soaring 30-foot ceilings, grand marble architecture, Palladian windows, crystal chandeliers, and state-of-the-art production capabilities, 48 Wall Street delivers an atmosphere that inspires collaboration, elevates presentations, and leaves a lasting impression on clients, colleagues, and distinguished guests alike.\n\nAt 48 Wall Street, every corporate event becomes an opportunity to inspire, connect, and lead within one of New York City's most iconic business landmarks.",
+    "48 Wall Street is a corporate event venue in New York City's Financial District with event spaces for 50 to 500 guests. It has a 9,000 square foot main hall, six breakout rooms, and in-house catering, AV and production, steps from the Wall Street 2 and 3 subway station.\n\nOriginally built in 1927 as the Bank of New York & Trust Company, 48 Wall Street has long stood as a symbol of leadership, commerce, and financial excellence. Today, its magnificent Banking Hall continues that legacy by hosting executive conferences, investor meetings, annual general meetings, product launches, leadership summits, client receptions, shareholder events, award ceremonies, and corporate celebrations in an environment unlike any traditional hotel ballroom or convention center.\n\nFrom intimate executive board meetings to conferences accommodating hundreds of attendees, our versatile event spaces are supported by a full-service team dedicated to flawless execution. We provide comprehensive event planning, award-winning culinary experiences, audiovisual production, intelligent lighting, staging, scenic fabrication, branding, registration services, entertainment, and on-site event management, ensuring every detail is executed with precision and professionalism.\n\nWith soaring 30-foot ceilings, grand marble architecture, Palladian windows, crystal chandeliers, and state-of-the-art production capabilities, 48 Wall Street delivers an atmosphere that inspires collaboration, elevates presentations, and leaves a lasting impression on clients, colleagues, and distinguished guests alike.\n\nAt 48 Wall Street, every corporate event becomes an opportunity to inspire, connect, and lead within one of New York City's most iconic business landmarks.",
   images: [
     {
       src: '/gallery/corporate/corporate-11.jpg',
-      alt: 'Corporate conference setup',
+      alt: 'Champagne wall with greenery and a neon Cheers sign at a reception',
     },
     {
       src: '/gallery/corporate/corporate-15.jpg',
-      alt: 'Investor summit conference with theater seating and main stage',
+      alt: 'Round tables facing a summit stage and screen in the banking hall',
     },
     {
       src: '/gallery/corporate/corporate-13.jpg',
-      alt: 'Corporate panel stage with LED screens and cocktail seating',
+      alt: 'Panel stage with screens and round tables under pink light',
     },
     {
       src: '/gallery/corporate/corporate-14.jpg',
-      alt: 'Corporate networking reception with lounge and cocktail tables',
+      alt: 'Rows of chairs facing a main stage at a company meeting',
     },
     {
       src: '/events/corporate/gallery-03.jpg',
@@ -1974,7 +2095,7 @@ export const corporateData: EventShowcaseProps = {
     },
     {
       src: '/events/corporate/gallery-04.jpg',
-      alt: 'Corporate conference',
+      alt: 'Registration desks under the marble staircase at an investor summit',
     },
   ],
   tags: [
@@ -1992,7 +2113,55 @@ export const corporateData: EventShowcaseProps = {
     { value: '30+', label: 'Years of Experience' },
     { value: '500', label: 'Guest Capacity' },
   ],
+  rooms: {
+    heading: 'Corporate Event Spaces and Capacities',
+    intro:
+      'Use one room or combine them. The main hall and the Concourse Level are joined by the marble staircase and an elevator.',
+    rows: [
+      {
+        ...roomFacts.mezzanine,
+        use: 'Town halls, award dinners, product launches and client receptions.',
+      },
+      {
+        ...roomFacts.concourse,
+        use: 'Six breakout rooms, a registration area or a smaller company event.',
+      },
+      {
+        ...roomFacts.upper,
+        use: 'VIP receptions, registration and cocktails above the main hall.',
+      },
+      {
+        ...roomFacts.office,
+        use: 'Board meetings, executive dinners and speaker green rooms.',
+      },
+      {
+        ...roomFacts.ballroom,
+        use: 'An open floor with natural light for conferences and company celebrations.',
+      },
+    ],
+  },
+  related: [
+    {
+      label: 'Conferences and meetings',
+      href: '/events/conferences',
+      text: 'Main stage, breakout rooms and full-day catering for conferences.',
+    },
+    {
+      label: 'Galas and awards dinners',
+      href: '/events/galas',
+      text: 'How a seated dinner with a stage program runs in the banking hall.',
+    },
+    {
+      label: 'Corporate holiday parties',
+      href: '/events/holiday-events',
+      text: 'Parties in the main hall, plus a speakeasy in the bank vault.',
+    },
+  ],
   info: [
+    {
+      heading: 'Which room works best for a corporate event of 200 people?',
+      body: 'For 200 people seated at dinner, use the Grand Mezzanine Banking Hall, which seats up to 350. For a standing reception of 200, the Concourse Vault Level is the closer fit because 200 is its full standing capacity. The two floors can also be used together for a program that needs a main room and breakouts.',
+    },
     {
       heading: 'What types of corporate events do you host?',
       body: 'We host the full range of corporate gatherings at 48 Wall Street including product launches, industry conferences, shareholder meetings, executive dinners, company galas, awards ceremonies, investor events, and holiday parties. Each event is planned and produced by our in-house team so you have one point of contact from start to finish.',
@@ -2007,7 +2176,15 @@ export const corporateData: EventShowcaseProps = {
     },
     {
       heading: 'How do I get pricing for a corporate event?',
-      body: 'Pricing depends on the date, event type, guest count, and services required. The best starting point is a quick conversation with our events team. Contact us through the form on this page or call us directly and we will put together a proposal based on your specific needs.',
+      body: 'Pricing depends on the date, event type, guest count, and services required. The best starting point is a quick conversation with our events team. Send an inquiry from the contact page or call 877.885.0705 and we will put together a proposal based on your specific needs.',
+    },
+    {
+      heading: 'Can we hold a product launch at 48 Wall Street?',
+      body: 'Yes. The venue hosts product launches, brand activations and press events. MME Worldwide builds stage sets, branded backdrops, signage and LED displays, and runs the sound and lighting. Send custom staging and fabrication requests at least three weeks before the event. The building is a landmark, so nothing can be attached to walls or columns without consent. Plan on freestanding pieces, screens and light for your branding.',
+    },
+    {
+      heading: 'How far in advance should we book a corporate event?',
+      body: 'Three to six months ahead is typical for corporate events. Shorter timelines can sometimes work, so ask about open dates. December dates often book out by September.',
     },
   ],
   primaryCtas: [
@@ -2046,34 +2223,34 @@ export const corporateData: EventShowcaseProps = {
 export const conferenceData: EventShowcaseProps = {
   brochure: generalBrochure,
   clientLogos: brandClientLogos,
-  title: 'Conference Venue in the Financial District',
-  subtitle: 'A Historic Meeting Space on Wall Street',
+  title: 'Conference and Meeting Space in NYC',
+  subtitle: 'A Historic Conference Venue on Wall Street',
   description:
-    'When a conference is held at 48 Wall Street, attendees notice. The 1927 banking hall carries a gravitas that sets the tone from the moment guests walk through the door, long before the program begins. With 9,000 square feet on the main level and an additional 3,000 square feet of breakout space on the Concourse Level, we accommodate everything from intimate board meetings to full-day industry conferences for up to 500 attendees. Our in-house production team handles all AV, staging, lighting, and catering so your team can focus entirely on the content.',
+    "48 Wall Street is a conference and meeting space in New York City's Financial District for 50 to 500 attendees. The main program runs in a 9,000 square foot hall from 1927, and six breakout rooms sit one floor below on the 3,000 square foot Concourse Level.\n\nOur in-house team handles AV, staging, lighting and catering, so you can focus on the speakers and the agenda.",
   images: [
     {
-      src: '/gallery/corporate/corporate-11.jpg',
-      alt: 'Conference setup at 48 Wall Street',
+      src: '/gallery/corporate/corporate-14.jpg',
+      alt: 'Rows of chairs facing a conference stage and screen in the banking hall',
     },
     {
-      src: '/gallery/corporate/corporate-08.jpg',
-      alt: 'Conference at 48 Wall Street Financial District',
+      src: '/spaces/concourse-level/hero-02.jpg',
+      alt: 'Concourse Level breakout room with rows of chairs and a podium',
     },
     {
-      src: '/gallery/corporate/corporate-09.jpg',
-      alt: 'Corporate meeting in historic NYC venue',
+      src: '/gallery/corporate/corporate-20.jpg',
+      alt: 'Panelists in white armchairs on a conference stage',
     },
     {
       src: '/gallery/corporate/corporate-07.jpg',
-      alt: 'Panel discussion at 48 Wall Street',
+      alt: 'Conference hall with rows of chairs, a camera platform and a stage',
     },
     {
       src: '/gallery/corporate/corporate-06.jpg',
-      alt: 'Business conference in Lower Manhattan',
+      alt: 'Round tables and a panel stage with screens under pink light',
     },
     {
       src: '/gallery/corporate/corporate-02.jpg',
-      alt: 'Executive meeting at Wall Street venue',
+      alt: 'Round tables facing a large presentation screen under blue light',
     },
   ],
   tags: [
@@ -2091,10 +2268,54 @@ export const conferenceData: EventShowcaseProps = {
     { value: '30+', label: 'Years of Experience' },
     { value: '500', label: 'Guest Capacity' },
   ],
+  rooms: {
+    heading: 'Meeting Space at 48 Wall Street',
+    intro:
+      'Run the keynote upstairs and breakouts downstairs, or book a single space for a smaller meeting.',
+    rows: [
+      {
+        ...roomFacts.mezzanine,
+        use: 'Keynotes, panels, plenary sessions and the closing reception.',
+      },
+      {
+        ...roomFacts.concourse,
+        use: 'Divides into six rooms for breakouts, workshops and training.',
+      },
+      {
+        ...roomFacts.office,
+        use: 'Board sessions, interviews and a speaker green room.',
+      },
+    ],
+  },
+  related: [
+    {
+      label: 'Corporate events',
+      href: '/events/corporate',
+      text: 'Town halls, product launches, client receptions and company dinners.',
+    },
+    {
+      label: 'AV and event production',
+      href: '/services/production',
+      text: 'Sound, screens, lighting, staging and live streaming by MME Worldwide.',
+    },
+    {
+      label: 'Floor plans',
+      href: '/about/floor-plans',
+      text: 'See each level before you plan the agenda.',
+    },
+  ],
   info: [
     {
       heading: 'What is the capacity for conferences at 48 Wall Street?',
-      body: 'The Grand Mezzanine Banking Hall accommodates up to 500 guests for a standing conference or networking reception, and up to 350 for a theater or classroom style setup. The Concourse Level beneath it holds up to 200 and divides into six separate breakout rooms, making it ideal for concurrent sessions or smaller working groups running alongside a larger main stage program.',
+      body: 'The Grand Mezzanine Banking Hall seats up to 350 and holds up to 500 for a standing reception. The Concourse Level beneath it seats 150 or holds 200 standing, and divides into six breakout rooms. Seat counts change with the stage, screens and camera positions, so send us your layout and we will confirm the number.',
+    },
+    {
+      heading: 'Can we book 48 Wall Street for a smaller meeting?',
+      body: 'Yes. The Concourse Level can be set in theater, classroom, boardroom or U-shaped layouts for meetings and training sessions, and The Alexander Hamilton Office suits a board meeting. Most events here start at 50 guests, so tell us your number and we will say which room fits.',
+    },
+    {
+      heading: 'Is there Wi-Fi for attendees and live streaming?',
+      body: 'Yes. A shared Wi-Fi network covers the venue for guests. Private networks, dedicated bandwidth and hardwired internet are available at extra cost for live streams and hybrid sessions. Request them at least two weeks before the event.',
     },
     {
       heading: 'What AV and production capabilities are available?',
@@ -2120,11 +2341,11 @@ export const conferenceData: EventShowcaseProps = {
   services: [
     {
       title: 'Main Stage Conferences',
-      body: 'The Banking Hall at 48 Wall Street is one of the most architecturally distinctive conference venues in New York City. Theater-style seating, full staging, and a ceiling height that makes every room feel significant. Whether you are hosting 100 or 500 attendees, the space commands attention and keeps your audience engaged. Our production team is on site to handle everything from opening remarks to the final Q and A.',
+      body: 'The Banking Hall at 48 Wall Street is one of the most architecturally distinctive conference venues in New York City. It has room for a full stage, large screens and a camera platform, with 30-foot ceilings above the audience. Our production team is on site to handle everything from opening remarks to the final Q and A.',
     },
     {
       title: 'Breakout Sessions and Workshops',
-      body: 'The Concourse Level gives your conference a dedicated space for parallel sessions, workshops, and smaller working groups. It divides into six separate rooms and sits directly beneath the main hall, so moving between the two levels is seamless. This setup lets you run a full conference program without needing to rent multiple buildings or shuttle guests across a campus.',
+      body: 'The Concourse Level gives your conference a dedicated space for parallel sessions, workshops, and smaller working groups. It divides into six separate rooms and sits directly beneath the main hall, so moving between the two levels is seamless. Rooms can be set theater style, as a classroom, as a boardroom or in a U shape, so each session gets the layout it needs.',
     },
     {
       title: 'Networking and Dining',
@@ -2294,6 +2515,23 @@ export const nonprofitData: EventShowcaseProps = {
       body: 'We accommodate seated gala dinners for up to 350 guests and cocktail receptions for up to 500 in the Grand Mezzanine. For smaller donor cultivation events or board receptions, the space can be configured to feel appropriately intimate. We have hosted non-profit events ranging from 75 to 450 guests in this venue.',
     },
   ],
+  related: [
+    {
+      label: 'Galas and awards dinners',
+      href: '/events/galas',
+      text: 'Room flow, stage and menu planning for any gala, charity or company.',
+    },
+    {
+      label: 'Event production',
+      href: '/services/production',
+      text: 'Sound, screens and lighting for auctions and speeches.',
+    },
+    {
+      label: 'Catering',
+      href: '/services/catering',
+      text: "Seated dinners and receptions by Tardi's Catering.",
+    },
+  ],
   primaryCta: {
     label: 'Schedule a Tour',
     href: '/contact',
@@ -2371,6 +2609,15 @@ export const mitzvahData: EventShowcaseProps = {
   ],
   info: [
     {
+      heading:
+        'How many guests can 48 Wall Street hold for a Bar or Bat Mitzvah?',
+      body: 'The venue hosts Bar and Bat Mitzvahs for 50 to 500 guests. The Grand Mezzanine seats up to 350 for dinner or holds 500 standing, and the Concourse Level seats up to 150 for a service or a separate party area for teens.',
+    },
+    {
+      heading: 'Is kosher catering available?',
+      body: "Yes. Tardi's Catering, the venue's catering partner, can provide kosher and non-kosher menus and works around dietary restrictions.",
+    },
+    {
       heading: 'Can we hold the service and the reception at 48 Wall Street?',
       body: 'Yes. The venue has distinct areas on separate levels that work well as a service space and a reception space. Your guests can move from one to the other without leaving the building, which simplifies logistics significantly for the family and keeps the energy of the day flowing naturally from ceremony into celebration.',
     },
@@ -2419,11 +2666,11 @@ export const mitzvahData: EventShowcaseProps = {
 
 export const holidayData: EventShowcaseProps = {
   brochure: holidayBrochure,
-  title: 'Holiday Event Venue on Wall Street',
+  title: 'Corporate Holiday Party Venue in NYC',
   subtitle: 'Celebrate the Season in Timeless New York Elegance',
   servicesVariant: 'sections',
   description:
-    'End the year in a setting designed to impress. At 48 Wall Street, holiday celebrations are elevated by the grandeur of a historic 1920s banking hall. Soaring ceilings, Art Deco chandeliers, marble details, and golden architectural accents create an atmosphere of effortless sophistication before the first guest arrives.\n\nFrom corporate holiday parties and client appreciation receptions to year-end galas and festive private celebrations, our team curates every detail with precision and style. Through exquisite catering, custom decor, immersive lighting, live entertainment, and full-scale event production, we transform each holiday gathering into a polished, memorable experience worthy of the season.\n\nWith decades of expertise hosting distinguished celebrations in the Financial District, 48 Wall Street offers more than a venue, it offers a complete holiday experience where your guests feel celebrated, your brand feels elevated, and the evening becomes the event everyone remembers.',
+    "48 Wall Street is a corporate holiday party venue in New York City's Financial District for 50 to 500 guests. Book the 1927 banking hall for a full company party, the bank vault for up to 200 guests, or a private room for a dinner of 4 to 8.\n\nFrom corporate holiday parties and client appreciation receptions to year-end galas and festive private celebrations, our team curates every detail with precision and style. Through exquisite catering, custom decor, immersive lighting, live entertainment, and full-scale event production, we transform each holiday gathering into a polished, memorable experience worthy of the season.\n\nWith decades of expertise hosting distinguished celebrations in the Financial District, 48 Wall Street offers more than a venue, it offers a complete holiday experience where your guests feel celebrated, your brand feels elevated, and the evening becomes the event everyone remembers.",
   images: [
     {
       src: '/events/holiday/gallery-01.jpg',
@@ -2465,10 +2712,46 @@ export const holidayData: EventShowcaseProps = {
     { value: '30+', label: 'Years of Experience' },
     { value: '500', label: 'Guest Capacity' },
   ],
+  rooms: {
+    heading: 'Pick a Room for Your Company Holiday Party',
+    intro:
+      'Match the room to your guest count first, then choose the theme and menu.',
+    rows: [
+      {
+        ...roomFacts.mezzanine,
+        use: 'Large company parties and year-end galas under the chandeliers.',
+      },
+      {
+        ...roomFacts.concourse,
+        use: 'The Vault, set as a 1920s speakeasy or a winter wonderland.',
+      },
+      {
+        ...roomFacts.office,
+        use: 'A private team or client dinner, from $500 per person before fees and tax.',
+      },
+    ],
+  },
+  related: [
+    {
+      label: 'Galas and black tie dinners',
+      href: '/events/galas',
+      text: 'Planning a year-end gala with awards, speeches and dancing.',
+    },
+    {
+      label: 'Corporate events',
+      href: '/events/corporate',
+      text: 'Spaces and capacities for company events all year.',
+    },
+    {
+      label: 'The Vault on the Concourse Level',
+      href: '/spaces/concourse-level',
+      text: 'Photos, floor plan and holiday themes for the bank vault level.',
+    },
+  ],
   info: [
     {
       heading: 'When should we book a holiday party at 48 Wall Street?',
-      body: 'November and December book up faster than any other time of year. If your company event is tied to a specific date in that window, we recommend reaching out before summer to lock in your preferred evening. For spring or fall holiday events there is generally more flexibility, but we still suggest contacting us as early as possible.',
+      body: 'Start planning in spring or early summer. November and December book faster than any other time of year, and December dates often book out by September. If you are asking later than that, call 877.885.0705 to check what is still open.',
     },
     {
       heading: 'Can you handle the decor and entertainment as well?',
@@ -2481,6 +2764,14 @@ export const holidayData: EventShowcaseProps = {
     {
       heading: 'Can you incorporate company branding into the event design?',
       body: 'Absolutely. We work with companies that want their logo and brand colors woven into the decor, and we can create branded signage, custom lighting projections, and tailored food and beverage programs that reflect your company identity. The goal is to make the event feel genuinely connected to your team.',
+    },
+    {
+      heading: 'What is the Hidden Holiday Speakeasy?',
+      body: 'It is a Prohibition inspired private event space in The Vault, the original bank vault level beneath the Banking Hall. It has a custom wooden bar, barrel highboy tables, lounge seating and a black and white dance floor, with a DJ and live entertainment. It holds up to 200 guests and is available from November 1, 2026.',
+    },
+    {
+      heading: 'How do I book a private holiday dinner?',
+      body: 'Reserve The Alexander Hamilton Private Dinner online at 48wallnyc.com. It costs $500 per person, plus a 24% administrative fee and 8.875% New York sales tax, so a party of six pays $4,050.15 in total. The room seats 4 to 8 guests and is never shared. Two hour seatings begin at 4pm, 6pm or 8pm on Mondays, Tuesdays and Saturdays from September 23 to December 30, 2026.',
     },
   ],
   primaryCta: {
@@ -2505,6 +2796,302 @@ export const holidayData: EventShowcaseProps = {
       title: 'End-of-Year Galas',
       subtitle: 'Close the Year with Distinction',
       body: "For organizations looking to conclude the year with elegance, gratitude, and impact, an end-of-year gala at 48 Wall Street offers an unforgettable setting for celebration. Surrounded by the grandeur of our historic Banking Hall, guests are welcomed into an atmosphere of sophistication, prestige, and timeless New York charm.\n\nOur experienced event team manages every element with white-glove precision, including multi-course culinary experiences, premium bar service, live entertainment, awards presentations, recognition moments, staging, lighting, audiovisual production, and custom decor. Every detail is thoughtfully orchestrated to reflect your company's culture, accomplishments, and vision for the year ahead.\n\nFrom executive leadership to valued employees, clients, and partners, your guests can simply enjoy the evening while our team delivers a seamless gala experience worthy of the occasion.",
+    },
+  ],
+};
+
+export const galaData: EventShowcaseProps = {
+  brochure: generalBrochure,
+  title: "Gala Venue in NYC's Financial District",
+  subtitle: 'Black Tie Dinners Under 30-Foot Ceilings',
+  servicesVariant: 'sections',
+  description:
+    "48 Wall Street is a gala venue in New York City's Financial District that seats up to 350 guests for dinner or holds up to 500 for a standing reception. Galas take place in the Grand Mezzanine Banking Hall, a 9,000 square foot room from 1927 with a marble staircase, crystal chandeliers and Palladian windows.\n\nThe hall already looks dressed, so many of the choices come down to lighting, linens and flowers. Catering, bar, AV, staging, decor and entertainment come from partners who work in the building, and one events team plans the evening with you from the first walkthrough to the end of the night.",
+  images: [
+    {
+      src: '/gallery/corporate/corporate-31.jpg',
+      alt: 'Gala tables with gold chargers and dark linens under a chandelier',
+    },
+    {
+      src: '/gallery/corporate/corporate-25.jpg',
+      alt: 'Red carpet with the 48 Wall Street logo between the curved staircases',
+    },
+    {
+      src: '/gallery/corporate/corporate-39.jpg',
+      alt: 'Dinner tables and a podium in the banking hall under blue light',
+    },
+    {
+      src: '/gallery/non/nonprofit-05.jpg',
+      alt: 'Banking hall set for a gala dinner with amber uplighting',
+    },
+    {
+      src: '/gallery/corporate/corporate-08.jpg',
+      alt: 'White linen tables facing a stage with gold balloon letters',
+    },
+    {
+      src: '/gallery/corporate/corporate-21.jpg',
+      alt: 'Dinner tables, a stage and a podium beneath the paneled ceiling',
+    },
+  ],
+  tags: [
+    'Black Tie Dinners',
+    'Awards Nights',
+    'Company Galas',
+    'Anniversary Galas',
+    'Charity Galas',
+    'Alumni Dinners',
+    'Year-End Galas',
+    'Cocktail Receptions',
+  ],
+  stats: [
+    { value: '1000+', label: 'Events Hosted' },
+    { value: '30+', label: 'Years of Experience' },
+    { value: '500', label: 'Guest Capacity' },
+  ],
+  rooms: {
+    heading: 'Gala Rooms and Capacities',
+    intro:
+      'Dinner goes in the main hall. The other spaces give cocktails and VIP guests a floor of their own.',
+    rows: [
+      {
+        ...roomFacts.mezzanine,
+        use: 'Seated dinner, stage program and dancing.',
+      },
+      {
+        ...roomFacts.concourse,
+        use: 'Cocktail hour for up to 200, or a separate private dining room.',
+      },
+      {
+        ...roomFacts.upper,
+        use: 'A sponsor or VIP reception looking over the dinner tables.',
+      },
+      {
+        ...roomFacts.ballroom,
+        use: 'An open fifth floor room with its own entrance, pantry and coat check.',
+      },
+    ],
+  },
+  info: [
+    {
+      heading: 'How many guests can a gala at 48 Wall Street seat?',
+      body: 'The Grand Mezzanine Banking Hall seats up to 350 guests for a gala dinner and holds up to 500 for a standing reception. A large stage, dance floor or auction display takes space from the tables, so share your program early and the team will draw a floor plan with a real seat count.',
+    },
+    {
+      heading: 'Can cocktails and dinner be in separate rooms?',
+      body: 'Yes. Guests can have cocktails on the Concourse Level, which holds 200 standing, then walk up the marble staircase to dinner. The Upper Mezzanine also works for cocktails or a VIP reception. For a guest list over 200, ask about splitting the cocktail hour between spaces.',
+    },
+    {
+      heading: 'How far in advance should we book a gala venue in NYC?',
+      body: 'Three to six months is typical for a company event at 48 Wall Street. For a December gala, start in spring or early summer, because December dates often book out by September.',
+    },
+    {
+      heading: 'How much does a gala at 48 Wall Street cost?',
+      body: 'Each gala is quoted individually. The price depends on the date, day of the week, guest count, menu, and how much staging, lighting and decor you need. Call 877.885.0705 or send an inquiry with those details to get a proposal.',
+    },
+    {
+      heading: 'Can we use candles, confetti or special effects?',
+      body: 'Candles need to be enclosed in approved glass containers. Confetti cannons, glitter, sparklers and pyrotechnics are prohibited unless the venue and the authorities approve them in writing, and haze or fog also needs approval first. Lighting design, projections and LED screens are simpler ways to create a big moment in the room.',
+    },
+    {
+      heading: 'Can our own planner or production crew work here?',
+      body: "Your event designer can work with the venue's exclusive vendors, and you may bring a technical director and a lead audio engineer to supervise sound. The venue's partners supply and run the AV, lighting, staging, decor and rentals.",
+    },
+  ],
+  related: [
+    {
+      label: 'Charity galas and fundraisers',
+      href: '/events/non-profit',
+      text: 'Auctions, paddle raises and donor receptions for non-profits.',
+    },
+    {
+      label: 'Corporate events',
+      href: '/events/corporate',
+      text: 'Meetings, launches and client receptions in the same building.',
+    },
+    {
+      label: 'Holiday galas',
+      href: '/events/holiday-events',
+      text: 'Year-end company parties and the holiday speakeasy.',
+    },
+  ],
+  primaryCta: {
+    label: 'Plan Your Gala',
+    href: '/contact',
+  },
+  secondaryCta: {
+    label: 'View Event Gallery',
+    href: '/gallery?tab=corporate',
+  },
+  services: [
+    {
+      title: 'How a Gala Evening Flows',
+      subtitle: 'Arrival, Cocktails, Dinner, Program',
+      image: '/gallery/bar/bar-10.jpg',
+      imageAlt:
+        'Red carpet at the foot of the marble staircase, seen from above',
+      body: 'Guests check in near the marble staircase, where there is room for a red carpet and a photo backdrop. Coat check attendants are available.\n\nCocktails can run on the Concourse Level or the Upper Mezzanine while the dinner tables are finished. When it is time to sit, guests take the staircase into the banking hall and find the room already lit.\n\nDinner, speeches, awards and dancing all happen in that one room, so nobody has to move again.',
+    },
+    {
+      title: 'Stage, Screens and Lighting',
+      subtitle: 'Run in House by MME Worldwide',
+      image: '/gallery/gallery-05.webp',
+      imageAlt:
+        'Gala tables facing a podium and large screens under blue light',
+      body: 'MME Worldwide, the production partner on site, provides the stage, sound, wireless microphones, screens or LED walls, and lighting. They can also record the program or stream it live.\n\nA few dates keep the show on track. Send custom staging and scenic requests at least three weeks ahead, lighting and color requests two weeks ahead, and final videos and slides one week ahead.\n\nUplighting does a lot here. The arches and the ceiling take color well, so the room can change between dinner, awards and dancing without moving any furniture.',
+    },
+    {
+      title: 'Dinner, Bar and Table Design',
+      subtitle: "Catering by Tardi's Catering",
+      image: '/events/nonprofit/gallery-02.jpg',
+      imageAlt:
+        'Dinner table with a crystal centerpiece and gold chargers near the stage',
+      body: "Tardi's Catering plans the menu with you, from passed hors d'oeuvres to a seated dinner with full waitstaff and bartenders. Kosher, halal, vegan, gluten-free and allergy needs can be covered.\n\nTables, chairs, linens, china, glassware and lounge furniture come from the venue's rental partner, and flowers and decor are handled by its design partners. The events team keeps all of it on one plan.\n\nFinal guest counts and menus are due two weeks before the event.",
+    },
+  ],
+};
+
+export const privatePartyData: EventShowcaseProps = {
+  brochure: generalBrochure,
+  title: 'Private Event Space in NYC for Milestone Parties',
+  subtitle: 'Sweet 16s, Quinceañeras, Birthdays and Engagements',
+  servicesVariant: 'sections',
+  description:
+    '48 Wall Street is a private event space in Lower Manhattan for birthdays, anniversaries, Sweet 16s, quinceañeras and engagement parties of 50 to 500 guests. You can book the 1927 banking hall for a big celebration or the bank vault level below it for a party of up to 200.\n\nThe events team plans the party with you and brings in the catering, bar, DJ, dance floor, lighting and decor. You choose the theme and the guest list, and they handle the vendors, the floor plan and the timing on the day.',
+  images: [
+    {
+      src: '/gallery/bar/bar-11.jpg',
+      alt: 'Party tables with white feather centerpieces beside a dance floor',
+    },
+    {
+      src: '/gallery/bar/bar-09.jpg',
+      alt: 'Red carpet leading to the double marble staircase with movie posters',
+    },
+    {
+      src: '/gallery/bar/bar-08.jpg',
+      alt: 'White lounge seating around a glowing table by the arched windows',
+    },
+    {
+      src: '/gallery/bar/bar-07.jpg',
+      alt: 'New York themed party with a Statue of Liberty prop in the banking hall',
+    },
+    {
+      src: '/gallery/bar/bar-20.jpg',
+      alt: 'Dance floor and white lounge seating under blue light in the banking hall',
+    },
+    {
+      src: '/spaces/hamilton-room/hero-02.jpg',
+      alt: 'The Alexander Hamilton Office with red striped seating and a fireplace',
+    },
+  ],
+  tags: [
+    'Sweet 16s',
+    'Quinceañeras',
+    'Birthday Parties',
+    'Engagement Parties',
+    'Anniversary Parties',
+    'Private Dinners',
+    'Family Celebrations',
+    'Themed Parties',
+  ],
+  stats: [
+    { value: '1000+', label: 'Events Hosted' },
+    { value: '30+', label: 'Years of Experience' },
+    { value: '500', label: 'Guest Capacity' },
+  ],
+  rooms: {
+    heading: 'Which Private Event Space Fits Your Party',
+    intro:
+      'Start with your guest count. Every space is in the same building, so larger parties can use more than one.',
+    rows: [
+      {
+        ...roomFacts.concourse,
+        use: 'Birthdays and engagement parties of 50 to 200, with a speakeasy look if you want it.',
+      },
+      {
+        ...roomFacts.mezzanine,
+        use: 'Sweet 16s, quinceañeras and family parties with dinner, a stage and dancing.',
+      },
+      {
+        ...roomFacts.office,
+        use: 'A birthday or anniversary dinner for a very small group.',
+      },
+    ],
+  },
+  info: [
+    {
+      heading: 'How many guests do you need for a private party?',
+      body: 'Parties at 48 Wall Street usually start at 50 guests and go up to 500. The Concourse Vault Level seats 150 or holds 200 standing, and the Grand Mezzanine seats 350 or holds 500 standing. For a very small group, The Alexander Hamilton Office seats 4 to 8 for a private dinner.',
+    },
+    {
+      heading: 'Can we host a Sweet 16 or quinceañera at 48 Wall Street?',
+      body: 'Yes. The Grand Mezzanine has a double marble staircase for the entrance, plus room for dinner tables, a stage and a dance floor. The team can arrange a DJ, photo booths, themed decor and lighting in your colors.',
+    },
+    {
+      heading: 'Can we bring our own DJ, band or decorator?',
+      body: "Entertainment and decor come through the venue's exclusive partners, who can book DJs, bands, dancers and specialty acts. If you have a performer in mind, ask before you sign with them. Any approved outside performer must send a certificate of insurance at least three weeks before the party.",
+    },
+    {
+      heading: 'Are sparklers, confetti or candles allowed?',
+      body: 'Plan without sparklers, confetti cannons and glitter. They are prohibited in this landmark building unless the venue and the authorities approve them in writing. Table candles need to be enclosed in approved glass containers. If you want birthday cake candles, ask the events team before the day.',
+    },
+    {
+      heading: 'How much does it cost to rent a private event space here?',
+      body: 'There is no fixed rental rate. Each party is quoted from the date, day of the week, guest count, menu, entertainment and decor. Call 877.885.0705 or send an inquiry with your date and guest count for a quote.',
+    },
+    {
+      heading: 'How early should we book a private party?',
+      body: 'Ask as soon as you have a date, especially for a weekend in spring or fall. Weddings and Bar or Bat Mitzvahs reserve those weekends 12 to 18 months ahead. Shorter timelines can sometimes work.',
+    },
+  ],
+  related: [
+    {
+      label: 'Bar and Bat Mitzvahs',
+      href: '/events/bar-bat-mitzvahs',
+      text: 'The service and the party in one building, with kosher catering available.',
+    },
+    {
+      label: 'Weddings',
+      href: '/events/weddings',
+      text: 'Ceremonies and receptions for 50 to 500 guests.',
+    },
+    {
+      label: 'Private holiday dinners',
+      href: '/events/holiday-events',
+      text: 'Dates, prices and booking for dinners of 4 to 8 guests.',
+    },
+  ],
+  primaryCta: {
+    label: 'Ask About a Date',
+    href: '/contact',
+  },
+  secondaryCta: {
+    label: 'View Party Gallery',
+    href: '/gallery?tab=bar',
+  },
+  services: [
+    {
+      title: 'Sweet 16s and Quinceañeras',
+      subtitle: 'An Entrance, a Dance Floor and Room for Family',
+      image: '/gallery/bar/bar-04.jpg',
+      imageAlt:
+        'Lit dance floor and DJ booth with pink uplighting and feather centerpieces',
+      body: 'The double marble staircase gives the guest of honor a real entrance, and it makes a strong spot for photos with the family or the court.\n\nDinner tables, a DJ booth and a dance floor fit in the same room, with lounge seating for relatives who would rather sit and talk. For a quinceañera, tell the team the order of the entrance, the waltz and the toast so the floor plan and lighting follow it.\n\nThemes can go as far as you like. MME Worldwide keeps an inventory of props and furniture and can build custom signs, backdrops and photo walls.',
+    },
+    {
+      title: 'Birthday, Anniversary and Engagement Parties',
+      subtitle: 'A Cocktail Party in the Bank Vault',
+      image: '/spaces/concourse-level/gallery-06.jpg',
+      imageAlt:
+        'Speakeasy set with a brick entrance, barrels and an oversized champagne bottle',
+      body: "The Concourse Vault Level suits a standing party with a bar, food stations and music. It is the original bank vault level of the building, with 14-foot ceilings and 3,000 square feet of floor.\n\nIt can also be set as a 1920s speakeasy with a wooden bar, barrel tables, lounge seating and a black and white dance floor. That works well for a birthday where the theme does half the hosting.\n\nTardi's Catering plans the menu, from passed bites to a seated dinner, and provides the bartenders and waitstaff.",
+    },
+    {
+      title: 'What the Team Takes Care Of',
+      subtitle: 'One Plan From Walkthrough to Breakdown',
+      image: '/gallery/bar/bar-12.jpg',
+      imageAlt:
+        'Gold accent chairs and buffet stations in the banking hall before a party',
+      body: "The events team handles the floor plan, vendor schedule, setup and breakdown, with an event manager on site during the party.\n\nCatering, bar, AV, lighting, entertainment, flowers and rentals are arranged through the venue's partners. Coat check attendants are available, and an elevator connects the main hall and the Concourse Level for guests who prefer not to use the stairs.\n\nFinal guest counts and menus are due two weeks before the party. Start with a tour in person or online, then send your date and guest count for a quote.",
     },
   ],
 };

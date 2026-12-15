@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Conference Venue NYC | Meeting Space',
+  title: 'Conference & Meeting Space in NYC',
   description:
-    'Host your conference at 48 Wall Street: a 9,000 sq ft main hall, 6 breakout rooms, full AV and catering for 50 to 500 attendees in the Financial District.',
+    'Conference and meeting space in NYC for 50 to 500 people: a 9,000 sq ft main hall, six breakout rooms, in-house AV and catering on Wall Street.',
   keywords:
     'conference venue NYC, meeting space Financial District, conference venue rental Manhattan, meeting venues NYC, corporate conference space Wall Street, conference center near me NYC, venue for conference Manhattan, board meeting venue NYC, meeting space rental Financial District, business conference NYC, Wall Street conference venue, summit venue Manhattan, workshop space NYC, seminar venue Financial District, corporate meeting room NYC, conference space NYC, conference venue rental Manhattan, corporate meeting venue NYC, conference venues near me, breakout room venue NYC, summit venue NYC, full day conference venue NYC, conference venue with catering NYC, seminar venue Manhattan, symposium venue NYC, conference venue 350 guests',
   openGraph: {
@@ -103,7 +103,7 @@ export default function ConferencesLayout({
                     '@type': 'Service',
                     name: 'Main Stage Conferences',
                     description:
-                      'Full-day or multi-day conferences in the Grand Mezzanine Banking Hall with theater seating for up to 500',
+                      'Full-day or multi-day conferences in the Grand Mezzanine Banking Hall for up to 500 attendees',
                   },
                 },
                 {
@@ -204,7 +204,7 @@ export default function ConferencesLayout({
                 '@type': 'LocationFeatureSpecification',
                 name: 'Grand Mezzanine Banking Hall',
                 value:
-                  '9,000 sq ft main conference hall with 30-foot ceilings and theater seating for 500',
+                  '9,000 sq ft main conference hall with 30-foot ceilings for up to 500 attendees',
               },
               {
                 '@type': 'LocationFeatureSpecification',
@@ -239,57 +239,6 @@ export default function ConferencesLayout({
             ],
             publicAccess: true,
             smokingAllowed: false,
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            mainEntity: [
-              {
-                '@type': 'Question',
-                name: 'What is the capacity for conferences at 48 Wall Street?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'The Grand Mezzanine Banking Hall accommodates up to 500 guests for a standing or theater-style conference and up to 350 for a seated setup. The Concourse Level adds 3,000 square feet of space that divides into six breakout rooms for smaller groups and concurrent sessions.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'Does 48 Wall Street have breakout rooms for conferences?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'Yes. The Concourse Level sits directly below the Grand Mezzanine and can be divided into six separate rooms for breakout sessions, workshops, and smaller working groups. It connects to the main hall via the grand marble staircase, making it easy for attendees to move between the main program and breakout sessions.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'What AV capabilities are available for conferences?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'Our in-house production partner MME Worldwide provides full conference AV including sound systems, presentation screens or LED walls, professional lighting, live streaming, recording, and on-site technical support. They work in this building regularly and can execute complex multi-room setups efficiently.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'Is catering available for full-day conferences?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'Yes. Our catering partner provides full-day conference dining including morning continental service, working lunches, afternoon refreshments, and evening networking receptions. Menus are customized to your event schedule and can accommodate all dietary requirements.',
-                },
-              },
-              {
-                '@type': 'Question',
-                name: 'How do I get pricing for a conference at 48 Wall Street?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'Contact our events team at info@48WallNYC.com or call 877.885.0705 with your event date, expected attendance, and program details. We will put together a proposal tailored to your specific conference needs.',
-                },
-              },
-            ],
           }),
         }}
       />

@@ -359,7 +359,9 @@ export default function SpaceDetails({
               <p className="font-secondary text-primary mb-4 text-sm tracking-[0.3em] uppercase">
                 Take a Tour
               </p>
-              <h2 className="heading-hero">Virtual Walkthrough</h2>
+              <h2 className="heading-hero max-sm:text-[clamp(2rem,10vw,3rem)]">
+                Virtual Walkthrough
+              </h2>
             </div>
 
             <div className="relative aspect-video w-full overflow-hidden bg-black">
@@ -485,7 +487,9 @@ export default function SpaceDetails({
               <p className="font-secondary text-primary mb-4 text-sm tracking-[0.3em] uppercase">
                 Take a Tour
               </p>
-              <h2 className="heading-hero">Virtual Walkthrough</h2>
+              <h2 className="heading-hero max-sm:text-[clamp(2rem,10vw,3rem)]">
+                Virtual Walkthrough
+              </h2>
               <p className="font-secondary text-dark-black/70 mx-auto mt-3 max-w-2xl text-base leading-relaxed md:text-lg">
                 Explore the space in an immersive 3D tour. Click and drag to
                 look around, and move through the room at your own pace.

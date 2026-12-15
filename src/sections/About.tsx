@@ -1,10 +1,18 @@
 'use client';
 
-import { useState } from 'react';
+import { Fragment, useState } from 'react';
 import CustomButton from '@/components/CustomButton';
 import Image from 'next/image';
 import Link from 'next/link';
 import { X, ChevronLeft, ChevronRight } from 'lucide-react';
+
+const eventLinks = [
+  { label: 'corporate events', href: '/events/corporate' },
+  { label: 'conferences', href: '/events/conferences' },
+  { label: 'weddings', href: '/events/weddings' },
+  { label: 'galas', href: '/events/galas' },
+  { label: 'private parties', href: '/events/private-parties' },
+];
 
 const aboutImages = [
   { src: '/about/hero-01.webp', alt: '48 Wall Street Venue' },
@@ -13,7 +21,7 @@ const aboutImages = [
 
   {
     src: '/gallery/corporate/corporate-12.jpg',
-    alt: '48 Wall Street Building Exterior',
+    alt: 'Banking hall with dinner tables and the marble stair balustrade',
   },
   { src: '/about/gallery-02.webp', alt: 'Concourse Level' },
   { src: '/about/gallery-03.webp', alt: 'Concourse Level' },
@@ -62,18 +70,28 @@ export default function About() {
               Welcome to 48 Wall Street
             </p>
             <div className="bg-primary mx-auto mb-8 h-px w-16"></div>
-            <h2 className="heading-hero">
-              Historic Event Venue in Lower Manhattan
-            </h2>
+            <h1 className="heading-hero">
+              Historic Event Venue in NYC&apos;s Financial District
+            </h1>
             <p className="text-lead">
-              Built in 1927 as the Bank of New York and Trust Company, 48 Wall
-              Street has been at the center of New York City history for nearly
-              a century. Today it is one of the most distinctive event venues in
-              the Financial District, offering 12,500 square feet of grand
-              historic space for corporate events, conferences, weddings, galas,
-              and private celebrations. The 30-foot ceilings, grand marble
-              staircase, crystal chandeliers, and original Palladian windows
-              create an atmosphere that no modern venue can manufacture.
+              48 Wall Street is a historic event venue in New York City&apos;s
+              Financial District for 50 to 500 guests. Built in 1927 as the Bank
+              of New York and Trust Company, it offers 12,500 square feet of
+              event space for{' '}
+              {eventLinks.map((link, i) => (
+                <Fragment key={link.href}>
+                  {i === eventLinks.length - 1 && 'and '}
+                  <Link
+                    href={link.href}
+                    className="decoration-primary hover:text-primary underline underline-offset-4 transition-colors duration-300"
+                  >
+                    {link.label}
+                  </Link>
+                  {i < eventLinks.length - 1 ? ', ' : '. '}
+                </Fragment>
+              ))}
+              The 30-foot ceilings, grand marble staircase, crystal chandeliers
+              and original Palladian windows are still in place.
             </p>
           </div>
 
@@ -96,7 +114,6 @@ export default function About() {
                   fill
                   sizes="(min-width: 768px) 50vw, 100vw"
                   quality={100}
-                  priority
                   className="object-cover transition-transform duration-500 group-hover:scale-110"
                   style={{
                     imageRendering: '-webkit-optimize-contrast',
@@ -161,7 +178,7 @@ export default function About() {
               >
                 <Image
                   src="/gallery/corporate/corporate-12.jpg"
-                  alt="48 Wall Street Building Exterior"
+                  alt="Banking hall with dinner tables and the marble stair balustrade"
                   fill
                   sizes="(min-width: 768px) 50vw, 100vw"
                   quality={100}

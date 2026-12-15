@@ -169,52 +169,6 @@ export default function LocationLayout({
         },
       ],
     },
-    {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Where is 48 Wall Street located?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: '48 Wall Street is located at 48 Wall St. Lobby 1, New York, NY 10005, in the heart of Manhattan’s Financial District, surrounded by major office buildings, shops, and landmarks.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Is there parking near 48 Wall Street?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes, there are multiple parking garages within a short walk of 48 Wall Street. Our interactive map highlights nearby parking options so guests can easily plan their arrival.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What public transportation options are nearby?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: '48 Wall Street is a short walk from several major subway lines serving Manhattan’s Financial District, making it convenient for guests traveling from across New York City and the surrounding area.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Are there hotels within walking distance of the venue?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes, the venue is surrounded by a variety of hotels within a 5 to 10 minute walk. Our location page includes an interactive map showing nearby hotel options for out-of-town guests.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What floors and spaces are available at 48 Wall Street?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: '48 Wall Street features multiple event levels, including a grand main floor, mezzanine, and lower-level spaces. Our location page includes floor descriptions so you can see how each level can be used for corporate events, weddings, social celebrations, and fashion shows.',
-          },
-        },
-      ],
-    },
   ];
 
   return (

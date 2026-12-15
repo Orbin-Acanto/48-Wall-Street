@@ -1,10 +1,9 @@
 import type { Metadata } from 'next';
-import { weddingData } from '@/data';
 
 export const metadata: Metadata = {
-  title: 'Historic Wedding Venue NYC',
+  title: 'Wedding Venue in Financial District NYC',
   description:
-    'A historic wedding venue in NYC on Wall Street. Ceremonies and receptions for 50 to 500 guests, with planning, catering and production in house.',
+    'Plan a 48 Wall Street wedding in a historic 1927 banking hall. Ceremony and reception for 50 to 500 guests, with planning and catering in house.',
   keywords:
     'wedding venue NYC, Manhattan wedding venue, historic wedding venue NYC, Financial District wedding, elegant wedding space Manhattan, grand wedding venue NYC, wedding venue with history, Lower Manhattan wedding, Wall Street wedding venue, wedding venue with marble staircase, 1920s wedding venue, wedding reception venue NYC, Manhattan wedding ceremony, wedding venue with catering NYC, unique wedding venue Manhattan, rent venue for wedding NYC, ballrooms for weddings NYC, wedding banquet hall Manhattan, wedding venue rental NYC, wedding venues near me, historic wedding venue Manhattan, wedding reception space NYC, NYC wedding venue 300 guests, downtown wedding venue NYC, landmark wedding venue NYC, wedding venue with marble staircase NYC, FiDi wedding venue, best historic wedding venues in NYC',
   openGraph: {
@@ -55,7 +54,7 @@ export default function EventsLayout({
               'Historic event venue hosting corporate events, weddings, Bar and Bat Mitzvahs, conferences, fashion shows, film shoots, holiday parties, and nonprofit galas',
             address: {
               '@type': 'PostalAddress',
-              streetAddress: '48 Wall Street',
+              streetAddress: '48 Wall Street, Lobby 1',
               addressLocality: 'New York',
               addressRegion: 'NY',
               postalCode: '10005',
@@ -117,30 +116,10 @@ export default function EventsLayout({
               {
                 '@type': 'ListItem',
                 position: 2,
-                name: 'Events',
-                item: 'https://www.48wallnyc.com/events',
-              },
-              {
-                '@type': 'ListItem',
-                position: 3,
                 name: 'Weddings',
                 item: 'https://www.48wallnyc.com/events/weddings',
               },
             ],
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            mainEntity: weddingData.info.map((item) => ({
-              '@type': 'Question',
-              name: item.heading,
-              acceptedAnswer: { '@type': 'Answer', text: item.body },
-            })),
           }),
         }}
       />
