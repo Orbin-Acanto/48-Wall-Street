@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { track } from '@vercel/analytics';
+import { isFidiTest } from '@/lib/fidi-test';
 import {
   X,
   ShoppingCart,
@@ -86,6 +87,7 @@ export default function CartModal({ isOpen, onClose }: CartModalProps) {
         // appliedPromo,
         contactInfo,
         timestamp: new Date().toISOString(),
+        ...(isFidiTest() ? { _test: '1' } : {}),
       };
 
       const webhookUrl = '/api/rental';

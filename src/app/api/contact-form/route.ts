@@ -167,14 +167,19 @@ export async function POST(request: NextRequest) {
     );
     const files = await toQueuedFiles(formData.getAll('attachments') as File[]);
 
+    const isTest = formData.get('_test') === '1';
     const crm = sendToCrm(
       'FIDI_CRM_CONTACT_KEY',
-      { ...fields, attachments: files.map((f) => f.name).join(', ') },
+      {
+        ...fields,
+        attachments: files.map((f) => f.name).join(', '),
+        ...(isTest ? { _test: '1' } : {}),
+      },
       request
     );
-    // n8n also runs as the fallback when it is switched off and the CRM failed.
+    // n8n also runs as the fallback when it is switched off and the CRM failed. Tests skip it.
     const n8nData =
-      n8nLeadsEnabled() || !(await crm)
+      !isTest && (n8nLeadsEnabled() || !(await crm))
         ? await deliverToN8n({
             target: 'N8N_LEAD_WEBHOOK_URL',
             kind: 'form',

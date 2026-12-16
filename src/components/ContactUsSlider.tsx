@@ -6,6 +6,7 @@ import { useRouter } from 'next/navigation';
 import React, { useEffect, useRef, useState } from 'react';
 import ReCAPTCHA from 'react-google-recaptcha';
 import { track } from '@vercel/analytics';
+import { isFidiTest } from '@/lib/fidi-test';
 
 const ContactUsSlider: React.FC = () => {
   const pathname = usePathname();
@@ -132,6 +133,7 @@ const ContactUsSlider: React.FC = () => {
       });
       formDataToSend.set('page', pathname || '/');
       formDataToSend.set('recaptchaToken', recaptchaToken);
+      if (isFidiTest()) formDataToSend.set('_test', '1');
 
       if (formStartTimeRef.current) {
         formDataToSend.set('formStartedAt', String(formStartTimeRef.current));

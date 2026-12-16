@@ -3,6 +3,19 @@ import { checkBotId } from 'botid/server';
 import { deliverToN8n } from '@/lib/n8n-queue';
 import { n8nLeadsEnabled, sendToCrm } from '@/lib/fidi-crm';
 
+type CartLine = { name?: string; quantity?: number; rentalDays?: number };
+
+// One line per cart item so staff can read the request in the CRM inbox.
+function rentalSummary(items: unknown): string {
+  const lines = Array.isArray(items)
+    ? (items as CartLine[]).map(
+        (item) =>
+          `${item.name ?? 'Item'}: ${item.quantity ?? 1} for ${item.rentalDays ?? 1} day(s)`
+      )
+    : [];
+  return ['Rental proposal request', ...lines].join('\n');
+}
+
 export async function POST(request: NextRequest) {
   const verification = await checkBotId();
   if (verification.isBot) {
@@ -13,17 +26,26 @@ export async function POST(request: NextRequest) {
   }
 
   try {
-    const body = await request.json();
+    const { _test, ...body } = await request.json();
+    const isTest = _test === '1';
 
     const submissionData = {
       ...body,
       submittedAt: new Date().toISOString(),
     };
 
-    const crm = sendToCrm('FIDI_CRM_RENTAL_KEY', submissionData, request);
-    // n8n also runs as the fallback when it is switched off and the CRM failed.
+    const crm = sendToCrm(
+      'FIDI_CRM_RENTAL_KEY',
+      {
+        ...submissionData,
+        message: rentalSummary(body.items),
+        ...(isTest ? { _test: '1' } : {}),
+      },
+      request
+    );
+    // n8n also runs as the fallback when it is switched off and the CRM failed. Tests skip it.
     const n8nData =
-      n8nLeadsEnabled() || !(await crm)
+      !isTest && (n8nLeadsEnabled() || !(await crm))
         ? await deliverToN8n({
             target: 'N8N_RENTAL_WEBHOOK_URL',
             kind: 'json',

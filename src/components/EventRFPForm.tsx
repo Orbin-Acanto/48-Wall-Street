@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { track } from '@vercel/analytics';
+import { isFidiTest } from '@/lib/fidi-test';
 import {
   ChevronDown,
   Volume2,
@@ -546,6 +547,7 @@ export default function EventRFPForm() {
           brandGuidelines: fields.brandGuidelines,
           specialRequests: fields.specialRequests,
         },
+        ...(isFidiTest() ? { _test: '1' } : {}),
       };
 
       const response = await fetch('/api/rfp', {

@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { checkBotId } from 'botid/server';
 import { deliverToN8n } from '@/lib/n8n-queue';
 import { n8nLeadsEnabled, sendToCrm } from '@/lib/fidi-crm';
+import { rfpHeadline, rfpSummary } from '@/lib/rfp-summary';
 
 /**
  * Event RFP wizard submissions.
@@ -33,10 +34,23 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const submission = { ...body, submittedAt: new Date().toISOString() };
-    const crm = sendToCrm('FIDI_CRM_RFP_KEY', submission, request);
-    // n8n also runs as the fallback when it is switched off and the CRM failed.
-    if (n8nLeadsEnabled() || !(await crm)) {
+    const { _test, ...answers } = body;
+    const isTest = _test === '1';
+    const submission = { ...answers, submittedAt: new Date().toISOString() };
+    // Plain fields the CRM maps on its own, a readable summary, and every answer under rfp.
+    const crm = sendToCrm(
+      'FIDI_CRM_RFP_KEY',
+      {
+        ...rfpHeadline(answers),
+        message: rfpSummary(answers),
+        rfp: answers,
+        submittedAt: submission.submittedAt,
+        ...(isTest ? { _test: '1' } : {}),
+      },
+      request
+    );
+    // n8n also runs as the fallback when it is switched off and the CRM failed. Tests skip it.
+    if (!isTest && (n8nLeadsEnabled() || !(await crm))) {
       await deliverToN8n({
         target: 'N8N_RFP_WEBHOOK_URL',
         kind: 'json',
