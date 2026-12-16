@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { track } from '@vercel/analytics';
 import { isFidiTest } from '@/lib/fidi-test';
+import SubscribeCheckbox from './SubscribeCheckbox';
 import {
   ChevronDown,
   Volume2,
@@ -117,9 +118,7 @@ function FieldCard({
   return (
     <div
       className={`group rounded border bg-white px-4 py-4 transition-all duration-200 hover:shadow-sm ${
-        error
-          ? 'border-red-400'
-          : 'border-gray-200 hover:border-gray-300'
+        error ? 'border-red-400' : 'border-gray-200 hover:border-gray-300'
       }`}
     >
       <label className="font-secondary mb-2 flex items-center gap-2 text-[10px] tracking-[0.15em] text-gray-400 uppercase">
@@ -351,6 +350,7 @@ export default function EventRFPForm() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [showModal, setShowModal] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
+  const [subscribe, setSubscribe] = useState(true);
   const [showContactErrors, setShowContactErrors] = useState(false);
 
   // Step 1 state
@@ -547,6 +547,7 @@ export default function EventRFPForm() {
           brandGuidelines: fields.brandGuidelines,
           specialRequests: fields.specialRequests,
         },
+        subscribe,
         ...(isFidiTest() ? { _test: '1' } : {}),
       };
 
@@ -774,7 +775,9 @@ export default function EventRFPForm() {
                       onChange={updateField}
                       required
                       error={
-                        showContactErrors ? contactErrors.contactName : undefined
+                        showContactErrors
+                          ? contactErrors.contactName
+                          : undefined
                       }
                     />
                     <FieldCard
@@ -1566,6 +1569,13 @@ export default function EventRFPForm() {
                     Continue
                   </CustomButton>
                 ) : (
+                  <SubscribeCheckbox
+                    checked={subscribe}
+                    onChange={setSubscribe}
+                    disabled={isSubmitting}
+                  />
+                )}
+                {step === STEP_LABELS.length - 1 && (
                   <CustomButton
                     variant="primary"
                     onClick={handleSubmit}

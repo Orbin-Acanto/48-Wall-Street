@@ -50,6 +50,7 @@ export interface FormDataType {
   page?: string;
   website?: string;
   additionalDates?: string;
+  subscribe?: boolean;
 }
 
 export interface Product {

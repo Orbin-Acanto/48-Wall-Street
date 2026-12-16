@@ -3,11 +3,13 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Send, User, Phone, Mail } from 'lucide-react';
+import SubscribeCheckbox from './SubscribeCheckbox';
 
 interface ContactInfo {
   name: string;
   phone: string;
   email: string;
+  subscribe: boolean;
 }
 
 interface ContactFormModalProps {
@@ -27,6 +29,7 @@ export default function ContactFormModal({
     name: '',
     phone: '',
     email: '',
+    subscribe: true,
   });
   const [formErrors, setFormErrors] = useState<{
     name?: string;
@@ -49,7 +52,7 @@ export default function ContactFormModal({
   // Reset form when modal closes
   useEffect(() => {
     if (!isOpen) {
-      setContactInfo({ name: '', phone: '', email: '' });
+      setContactInfo({ name: '', phone: '', email: '', subscribe: true });
       setFormErrors({});
     }
   }, [isOpen]);
@@ -206,6 +209,14 @@ export default function ContactFormModal({
                   </p>
                 )}
               </div>
+
+              <SubscribeCheckbox
+                checked={contactInfo.subscribe}
+                onChange={(subscribe) =>
+                  setContactInfo((prev) => ({ ...prev, subscribe }))
+                }
+                disabled={isSubmitting}
+              />
 
               {/* Submit Buttons */}
               <div className="flex gap-3 pt-4">

@@ -28,6 +28,7 @@ interface ContactInfo {
   name: string;
   phone: string;
   email: string;
+  subscribe?: boolean;
 }
 
 export default function CartModal({ isOpen, onClose }: CartModalProps) {

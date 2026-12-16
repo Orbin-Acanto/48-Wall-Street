@@ -173,6 +173,7 @@ export async function POST(request: NextRequest) {
       {
         ...fields,
         attachments: files.map((f) => f.name).join(', '),
+        subscribe: formData.get('subscribe') === 'true',
         ...(isTest ? { _test: '1' } : {}),
       },
       request

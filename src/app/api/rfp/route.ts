@@ -34,7 +34,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const { _test, ...answers } = body;
+    const { _test, subscribe, ...answers } = body;
     const isTest = _test === '1';
     const submission = { ...answers, submittedAt: new Date().toISOString() };
     // Plain fields the CRM maps on its own, a readable summary, and every answer under rfp.
@@ -45,6 +45,7 @@ export async function POST(request: NextRequest) {
         message: rfpSummary(answers),
         rfp: answers,
         submittedAt: submission.submittedAt,
+        subscribe: subscribe === true,
         ...(isTest ? { _test: '1' } : {}),
       },
       request

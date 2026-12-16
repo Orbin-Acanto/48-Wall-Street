@@ -39,6 +39,7 @@ export async function POST(request: NextRequest) {
       {
         ...submissionData,
         message: rentalSummary(body.items),
+        subscribe: body.contactInfo?.subscribe === true,
         ...(isTest ? { _test: '1' } : {}),
       },
       request

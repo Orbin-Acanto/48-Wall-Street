@@ -8,6 +8,7 @@ import { useRouter } from 'next/navigation';
 import ReCAPTCHA from 'react-google-recaptcha';
 import { track } from '@vercel/analytics';
 import { isFidiTest } from '@/lib/fidi-test';
+import SubscribeCheckbox from './SubscribeCheckbox';
 
 const ContactUs: React.FC = () => {
   const pathname = usePathname();
@@ -33,6 +34,7 @@ const ContactUs: React.FC = () => {
     attachments: [],
     page: pathname || '/',
     website: '',
+    subscribe: true,
     additionalDates: '',
   });
 
@@ -184,6 +186,7 @@ const ContactUs: React.FC = () => {
           attachments: [],
           page: pathname || '/',
           website: '',
+          subscribe: true,
           additionalDates: '',
         });
 
@@ -364,6 +367,13 @@ const ContactUs: React.FC = () => {
                 </select>
               </div>
 
+              <SubscribeCheckbox
+                checked={formData.subscribe ?? true}
+                onChange={(subscribe) =>
+                  setFormData((prev) => ({ ...prev, subscribe }))
+                }
+                className="justify-center pt-2"
+              />
               <div className="flex justify-center py-4">
                 <ReCAPTCHA
                   ref={recaptchaRef}
