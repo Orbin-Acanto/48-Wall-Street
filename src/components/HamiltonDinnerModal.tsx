@@ -1,6 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useMemo, useState } from 'react';
+import Link from 'next/link';
 import Image from 'next/image';
 import { motion, AnimatePresence } from 'framer-motion';
 import ShareThemeButton from './ShareThemeButton';
@@ -8,7 +9,7 @@ import ShareThemeButton from './ShareThemeButton';
 interface HamiltonDinnerModalProps {
   open: boolean;
   onClose: () => void;
-  /** Opens the booking flow, so the story leads straight into a reservation. */
+  /** Opens the booking flow. Left out while no dates are open, so the story leads to the contact page. */
   onReserve?: () => void;
 }
 
@@ -703,18 +704,29 @@ export default function HamiltonDinnerModal({
                           variants={fadeUp}
                           className="font-secondary mx-auto mb-10 max-w-md text-[14.5px] leading-[1.9] text-gray-300"
                         >
-                          Choose your date and seating, and our team will be in
-                          touch to plan the menu around your table.
+                          {onReserve
+                            ? 'Choose your date and seating, and our team will be in touch to plan the menu around your table.'
+                            : 'Tell us the date you have in mind, and our team will be in touch to plan the evening around your table.'}
                         </motion.p>
 
                         <motion.div variants={fadeUp}>
-                          <button
-                            type="button"
-                            onClick={reserve}
-                            className="font-secondary bg-primary hover:bg-primary/90 text-dark-black mx-auto block w-full max-w-sm cursor-pointer px-8 py-4 text-center text-[11px] font-semibold tracking-[0.2em] uppercase shadow-xl transition-all duration-300"
-                          >
-                            Check Availability
-                          </button>
+                          {onReserve ? (
+                            <button
+                              type="button"
+                              onClick={reserve}
+                              className="font-secondary bg-primary hover:bg-primary/90 text-dark-black mx-auto block w-full max-w-sm cursor-pointer px-8 py-4 text-center text-[11px] font-semibold tracking-[0.2em] uppercase shadow-xl transition-all duration-300"
+                            >
+                              Check Availability
+                            </button>
+                          ) : (
+                            <Link
+                              href="/contact"
+                              onClick={handleClose}
+                              className="font-secondary bg-primary hover:bg-primary/90 text-dark-black mx-auto block w-full max-w-sm cursor-pointer px-8 py-4 text-center text-[11px] font-semibold tracking-[0.2em] uppercase shadow-xl transition-all duration-300"
+                            >
+                              Contact Us
+                            </Link>
+                          )}
                         </motion.div>
 
                         <motion.p

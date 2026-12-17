@@ -16,6 +16,9 @@ interface PrivateDinnerBannerProps {
 
 const AVAILABLE_DAYS = ['Monday', 'Tuesday', 'Saturday'];
 
+// Off since 2026-12-16: no dates are open online. Set to true when dates are released.
+const ONLINE_BOOKING = false;
+
 /**
  * Private Dinner Experience banner for The Alexander Hamilton Office.
  *
@@ -132,13 +135,15 @@ export default function PrivateDinnerBanner({
             </div>
 
             <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
-              <button
-                type="button"
-                onClick={() => setBookingOpen(true)}
-                className="font-secondary bg-primary hover:bg-primary/90 text-dark-black inline-block w-full cursor-pointer px-10 py-4 text-center text-xs font-semibold tracking-[0.18em] uppercase shadow-lg transition-all duration-300 hover:shadow-xl sm:w-auto"
-              >
-                Reserve Now
-              </button>
+              {ONLINE_BOOKING && (
+                <button
+                  type="button"
+                  onClick={() => setBookingOpen(true)}
+                  className="font-secondary bg-primary hover:bg-primary/90 text-dark-black inline-block w-full cursor-pointer px-10 py-4 text-center text-xs font-semibold tracking-[0.18em] uppercase shadow-lg transition-all duration-300 hover:shadow-xl sm:w-auto"
+                >
+                  Reserve Now
+                </button>
+              )}
 
               <button
                 type="button"
@@ -159,14 +164,16 @@ export default function PrivateDinnerBanner({
       <HamiltonDinnerModal
         open={storyOpen}
         onClose={() => setStoryOpen(false)}
-        onReserve={() => setBookingOpen(true)}
+        onReserve={ONLINE_BOOKING ? () => setBookingOpen(true) : undefined}
       />
 
-      <BookingModal
-        experience="hamilton"
-        open={bookingOpen}
-        onClose={() => setBookingOpen(false)}
-      />
+      {ONLINE_BOOKING && (
+        <BookingModal
+          experience="hamilton"
+          open={bookingOpen}
+          onClose={() => setBookingOpen(false)}
+        />
+      )}
     </section>
   );
 }
